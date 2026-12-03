@@ -252,29 +252,43 @@ export const MIME = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', w
  * render(ctx, img, values, canvas) draws the result; it may resize canvas first.
  * controls: {id: control} (values read via .value / .checked)
  */
-export function imageTool(root, { controls = {}, render, outType = 'png', accept = 'image/*', note: noteText, formatChoice = true }) {
-  let img = null, file = null;
+export function imageTool(root, { controls = {}, render, outType = 'png', accept = 'image/*', note: noteText, formatChoice = true, previewMax = 1600 }) {
+  let img = null, file = null, small = null;
   const cv = canvas(1, 1);
   const prev = h('div', { class: 'preview hidden' }, cv);
   const fmtSel = select([['png', 'PNG'], ['jpg', 'JPG'], ['webp', 'WebP']], outType);
   const info = h('span', { class: 'note' });
   const err = errorBox();
   const vals = () => { const o = {}; for (const [k, c] of Object.entries(controls)) o[k] = c.box ? c.checked : c.value; return o; };
-  const draw = async () => {
-    if (!img) return; err.textContent = '';
-    try {
-      cv.width = img.naturalWidth; cv.height = img.naturalHeight;
-      const ctx = cv.getContext('2d', { willReadFrequently: true });
-      ctx.clearRect(0, 0, cv.width, cv.height);
-      await render(ctx, img, vals(), cv);
-      info.textContent = `${cv.width} × ${cv.height}px`;
-    } catch (e) { err.textContent = e.message; }
+  const paint = async (target, source) => {
+    target.width = source.naturalWidth; target.height = source.naturalHeight;
+    const ctx = target.getContext('2d', { willReadFrequently: true });
+    ctx.clearRect(0, 0, target.width, target.height);
+    await render(ctx, source, vals(), target);
+  };
+  // Live preview runs on a downscaled copy (fast); downloads always re-render the original at full size.
+  let queued = false, running = false;
+  const draw = () => {
+    if (!img) return; if (running) { queued = true; return; }
+    running = true;
+    requestAnimationFrame(async () => {
+      err.textContent = '';
+      try {
+        await paint(cv, small || img);
+        info.textContent = `${img.naturalWidth} × ${img.naturalHeight}px` + (small ? ' · preview scaled, download is full size' : '');
+      } catch (e) { err.textContent = e.message; }
+      running = false; if (queued) { queued = false; draw(); }
+    });
   };
   for (const c of Object.values(controls)) { c.addEventListener('input', draw); c.addEventListener('change', draw); }
   const dl = button('Download', async () => {
     if (!img) return;
-    const t = fmtSel.value; const blob = await canvasToBlob(cv, MIME[t], 0.92);
-    download(blob, baseName(file.name) + '-edited.' + t);
+    try {
+      const full = small ? canvas(1, 1) : cv;
+      if (small) await paint(full, img);
+      const t = fmtSel.value; const blob = await canvasToBlob(full, MIME[t], 0.92);
+      download(blob, baseName(file.name) + '-edited.' + t);
+    } catch (e) { err.textContent = e.message; }
   }, 'primary');
   const ctrlEntries = Object.entries(controls);
   const ctrlPanel = h('div', { class: 'panel hidden' }, row(...ctrlEntries.map(([k, c]) => c.box ? c : field(c.dataset?.label || k, c))),
@@ -282,6 +296,12 @@ export function imageTool(root, { controls = {}, render, outType = 'png', accept
   root.append(fileDrop({ accept, onFiles: async ([f]) => {
     file = f; img = await loadImage(f).catch(e => { err.textContent = e.message; return null; });
     if (!img) return;
+    small = null;
+    const long = Math.max(img.naturalWidth, img.naturalHeight);
+    if (previewMax && long > previewMax) {
+      const k = previewMax / long, c = imageToCanvas(img, Math.round(img.naturalWidth * k), Math.round(img.naturalHeight * k));
+      small = await loadImage(await canvasToBlob(c, 'image/png'));
+    }
     prev.classList.remove('hidden'); ctrlPanel.classList.remove('hidden'); draw();
   } }), noteText ? note(noteText) : '', ctrlPanel, err, prev);
   return { redraw: draw, get img() { return img; }, canvas: cv };
