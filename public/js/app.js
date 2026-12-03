@@ -172,5 +172,13 @@ document.addEventListener('click', (e) => {
   e.preventDefault(); go(a.getAttribute('href')); searchInput.value = ''; results.hidden = true;
 });
 window.addEventListener('popstate', route);
+// Warm the category module on hover/focus so the tool opens instantly.
+const warm = (e) => {
+  const a = e.target.closest?.('a[data-link]'); if (!a) return;
+  const t = bySlug[a.getAttribute('href').slice(1)];
+  if (t && !modCache[t.cat]) { const p = modCache[t.cat] = import('/js/tools/' + t.cat + '.js'); p.catch(() => { delete modCache[t.cat]; }); }
+};
+document.addEventListener('pointerover', warm, { passive: true });
+document.addEventListener('focusin', warm);
 window.__toolCleanup = window.__toolCleanup || [];
 route();
