@@ -1,0 +1,3494 @@
+[
+ {
+  "slug": "photo-editor",
+  "cat": "images",
+  "name": "Photo Editor",
+  "desc": "Crop, adjust, filter, annotate and layer photos"
+ },
+ {
+  "slug": "screenshot-studio",
+  "cat": "images",
+  "name": "Screenshot Studio",
+  "desc": "Frame screenshots with backgrounds, shadows and annotations"
+ },
+ {
+  "slug": "image-compress",
+  "cat": "images",
+  "name": "Image Compressor",
+  "desc": "Make images smaller with a live quality preview"
+ },
+ {
+  "slug": "image-convert",
+  "cat": "images",
+  "name": "Image Converter",
+  "desc": "Convert between PNG, JPEG, WebP and AVIF"
+ },
+ {
+  "slug": "image-resize",
+  "cat": "images",
+  "name": "Image Resizer",
+  "desc": "Resize by pixels or percentage with aspect lock"
+ },
+ {
+  "slug": "pdf-to-images",
+  "cat": "images",
+  "name": "PDF to Images",
+  "desc": "Render pages to PNG or JPEG at any DPI"
+ },
+ {
+  "slug": "remove-metadata",
+  "cat": "images",
+  "name": "Remove Metadata",
+  "desc": "Strip EXIF and GPS data without re-encoding"
+ },
+ {
+  "slug": "images-to-pdf",
+  "cat": "images",
+  "name": "Images to PDF",
+  "desc": "Combine images into a single PDF"
+ },
+ {
+  "slug": "image-crop",
+  "cat": "images",
+  "name": "Image Cropper",
+  "desc": "Crop to any aspect ratio, then export"
+ },
+ {
+  "slug": "image-rotate",
+  "cat": "images",
+  "name": "Image Rotator",
+  "desc": "Rotate, flip and straighten images"
+ },
+ {
+  "slug": "image-metadata",
+  "cat": "images",
+  "name": "Image Metadata",
+  "desc": "Inspect EXIF, camera, GPS and dimensions"
+ },
+ {
+  "slug": "image-optimizer",
+  "cat": "images",
+  "name": "Image Optimizer",
+  "desc": "One-click WebP optimization for the web"
+ },
+ {
+  "slug": "batch-resize",
+  "cat": "images",
+  "name": "Batch Resize",
+  "desc": "Resize dozens of images at once"
+ },
+ {
+  "slug": "batch-convert",
+  "cat": "images",
+  "name": "Batch Converter",
+  "desc": "Convert many images to one format"
+ },
+ {
+  "slug": "batch-compress",
+  "cat": "images",
+  "name": "Batch Compressor",
+  "desc": "Compress a whole folder of images"
+ },
+ {
+  "slug": "image-redact",
+  "cat": "images",
+  "name": "Blur & Redact",
+  "desc": "Hide faces, names and numbers before sharing"
+ },
+ {
+  "slug": "image-pixelate",
+  "cat": "images",
+  "name": "Pixelate",
+  "desc": "Pixelate selected areas of an image"
+ },
+ {
+  "slug": "image-split",
+  "cat": "images",
+  "name": "Image Splitter",
+  "desc": "Cut an image into a grid of tiles"
+ },
+ {
+  "slug": "image-combine",
+  "cat": "images",
+  "name": "Image Combiner",
+  "desc": "Join images side by side or stacked"
+ },
+ {
+  "slug": "contact-sheet",
+  "cat": "images",
+  "name": "Contact Sheet",
+  "desc": "Lay out many images in a captioned grid"
+ },
+ {
+  "slug": "color-extractor",
+  "cat": "images",
+  "name": "Color Extractor",
+  "desc": "Pull the dominant colors out of an image"
+ },
+ {
+  "slug": "image-palette",
+  "cat": "images",
+  "name": "Palette from Image",
+  "desc": "Turn a photo into a CSS-ready palette"
+ },
+ {
+  "slug": "image-dimensions",
+  "cat": "images",
+  "name": "Image Dimensions",
+  "desc": "Width, height, aspect ratio and megapixels"
+ },
+ {
+  "slug": "image-compare",
+  "cat": "images",
+  "name": "Image Compare",
+  "desc": "Compare two images with a slider or difference view"
+ },
+ {
+  "slug": "image-watermark",
+  "cat": "images",
+  "name": "Image Watermark",
+  "desc": "Stamp text across one or many images"
+ },
+ {
+  "slug": "image-filters",
+  "cat": "images",
+  "name": "Image Filters",
+  "desc": "Apply film looks like Noir, Warm and Matte"
+ },
+ {
+  "slug": "image-effects",
+  "cat": "images",
+  "name": "Image Effects",
+  "desc": "21 effects: duotone, halftone, sketch, emboss, edges, posterize and more"
+ },
+ {
+  "slug": "grayscale-image",
+  "cat": "images",
+  "name": "Grayscale Image",
+  "desc": "Convert a photo to black and white"
+ },
+ {
+  "slug": "sepia-filter",
+  "cat": "images",
+  "name": "Sepia Filter",
+  "desc": "Warm vintage brown tones"
+ },
+ {
+  "slug": "invert-image",
+  "cat": "images",
+  "name": "Invert Colors",
+  "desc": "Negative of an image"
+ },
+ {
+  "slug": "duotone-generator",
+  "cat": "images",
+  "name": "Duotone Effect",
+  "desc": "Map shadows and highlights to two colors"
+ },
+ {
+  "slug": "posterize-image",
+  "cat": "images",
+  "name": "Posterize Image",
+  "desc": "Reduce to a few color levels"
+ },
+ {
+  "slug": "threshold-image",
+  "cat": "images",
+  "name": "Black & White Threshold",
+  "desc": "Pure black and white, adjustable cutoff"
+ },
+ {
+  "slug": "emboss-image",
+  "cat": "images",
+  "name": "Emboss Effect",
+  "desc": "Raised relief look"
+ },
+ {
+  "slug": "edge-detection",
+  "cat": "images",
+  "name": "Edge Detection",
+  "desc": "Sobel edges: outlines of an image"
+ },
+ {
+  "slug": "photo-to-sketch",
+  "cat": "images",
+  "name": "Photo to Pencil Sketch",
+  "desc": "Turn a photo into a pencil drawing"
+ },
+ {
+  "slug": "halftone-generator",
+  "cat": "images",
+  "name": "Halftone Generator",
+  "desc": "Comic-style dot screens"
+ },
+ {
+  "slug": "pixel-art-maker",
+  "cat": "images",
+  "name": "Pixelate Image",
+  "desc": "Blocky pixel-art look for the whole image"
+ },
+ {
+  "slug": "colorize-image",
+  "cat": "images",
+  "name": "Colorize Image",
+  "desc": "Tint a whole image with one color"
+ },
+ {
+  "slug": "vignette-effect",
+  "cat": "images",
+  "name": "Vignette",
+  "desc": "Darken the edges to focus attention"
+ },
+ {
+  "slug": "film-grain",
+  "cat": "images",
+  "name": "Film Grain",
+  "desc": "Add analog grain and noise"
+ },
+ {
+  "slug": "blur-image",
+  "cat": "images",
+  "name": "Blur Image",
+  "desc": "Blur a whole image (for backgrounds)"
+ },
+ {
+  "slug": "sharpen-image",
+  "cat": "images",
+  "name": "Sharpen Image",
+  "desc": "Crisper detail"
+ },
+ {
+  "slug": "gamma-correction",
+  "cat": "images",
+  "name": "Gamma Correction",
+  "desc": "Brighten or darken midtones"
+ },
+ {
+  "slug": "hue-shift",
+  "cat": "images",
+  "name": "Hue Shift",
+  "desc": "Rotate every color around the color wheel"
+ },
+ {
+  "slug": "solarize-image",
+  "cat": "images",
+  "name": "Solarize",
+  "desc": "Partially inverted, surreal tones"
+ },
+ {
+  "slug": "image-color-blindness",
+  "cat": "images",
+  "name": "Color Blindness Check (Image)",
+  "desc": "Preview a screenshot or chart under four types of color blindness"
+ },
+ {
+  "slug": "image-viewer",
+  "cat": "images",
+  "name": "Image Viewer",
+  "desc": "Zoom, pan and flip through images with the keyboard"
+ },
+ {
+  "slug": "image-transform",
+  "cat": "images",
+  "name": "Rotate, Flip & Crop (Batch)",
+  "desc": "Rotate, flip, crop to a ratio and frame, one image or hundreds"
+ },
+ {
+  "slug": "image-flip",
+  "cat": "images",
+  "name": "Image Flipper",
+  "desc": "Mirror an image horizontally or vertically"
+ },
+ {
+  "slug": "batch-rotate",
+  "cat": "images",
+  "name": "Batch Rotate",
+  "desc": "Rotate or flip many images at once"
+ },
+ {
+  "slug": "batch-crop",
+  "cat": "images",
+  "name": "Batch Crop to Ratio",
+  "desc": "Crop many images to 1:1, 4:5, 16:9 and more"
+ },
+ {
+  "slug": "image-border",
+  "cat": "images",
+  "name": "Add Border & Frame",
+  "desc": "Borders, padding, shadows and a background around photos"
+ },
+ {
+  "slug": "rounded-corners",
+  "cat": "images",
+  "name": "Rounded Corners",
+  "desc": "Round the corners of any image (transparent PNG)"
+ },
+ {
+  "slug": "circle-crop",
+  "cat": "images",
+  "name": "Circle Crop",
+  "desc": "Crop to a circle, for avatars and profile photos"
+ },
+ {
+  "slug": "screenshot-stitch-vertical",
+  "cat": "images",
+  "name": "Stitch Screenshots (Vertical)",
+  "desc": "Combine screenshots into one long image"
+ },
+ {
+  "slug": "screenshot-stitch-horizontal",
+  "cat": "images",
+  "name": "Stitch Images (Side by Side)",
+  "desc": "Join images left to right"
+ },
+ {
+  "slug": "browser-mockup",
+  "cat": "images",
+  "name": "Browser Mockup",
+  "desc": "Put a screenshot in a browser window"
+ },
+ {
+  "slug": "macos-window-frame",
+  "cat": "images",
+  "name": "macOS Window Frame",
+  "desc": "Screenshot in a macOS window with traffic lights"
+ },
+ {
+  "slug": "windows-window-frame",
+  "cat": "images",
+  "name": "Windows Window Frame",
+  "desc": "Screenshot in a Windows-style title bar"
+ },
+ {
+  "slug": "phone-mockup",
+  "cat": "images",
+  "name": "Phone Mockup",
+  "desc": "Screenshot inside a modern phone frame"
+ },
+ {
+  "slug": "laptop-mockup",
+  "cat": "images",
+  "name": "Laptop Mockup",
+  "desc": "Screenshot on a laptop screen"
+ },
+ {
+  "slug": "jpg-to-png",
+  "cat": "images",
+  "name": "JPG to PNG",
+  "desc": "Convert JPG images to PNG, one or many"
+ },
+ {
+  "slug": "png-to-jpg",
+  "cat": "images",
+  "name": "PNG to JPG",
+  "desc": "Convert PNG images to JPG, one or many"
+ },
+ {
+  "slug": "jpg-to-webp",
+  "cat": "images",
+  "name": "JPG to WebP",
+  "desc": "Convert JPG images to WebP, one or many"
+ },
+ {
+  "slug": "png-to-webp",
+  "cat": "images",
+  "name": "PNG to WebP",
+  "desc": "Convert PNG images to WebP, one or many"
+ },
+ {
+  "slug": "webp-to-jpg",
+  "cat": "images",
+  "name": "WebP to JPG",
+  "desc": "Convert WebP images to JPG, one or many"
+ },
+ {
+  "slug": "webp-to-png",
+  "cat": "images",
+  "name": "WebP to PNG",
+  "desc": "Convert WebP images to PNG, one or many"
+ },
+ {
+  "slug": "avif-to-jpg",
+  "cat": "images",
+  "name": "AVIF to JPG",
+  "desc": "Convert AVIF images to JPG, one or many"
+ },
+ {
+  "slug": "avif-to-png",
+  "cat": "images",
+  "name": "AVIF to PNG",
+  "desc": "Convert AVIF images to PNG, one or many"
+ },
+ {
+  "slug": "bmp-to-png",
+  "cat": "images",
+  "name": "BMP to PNG",
+  "desc": "Convert BMP images to PNG, one or many"
+ },
+ {
+  "slug": "gif-to-png",
+  "cat": "images",
+  "name": "GIF to PNG",
+  "desc": "Convert GIF images to PNG, one or many"
+ },
+ {
+  "slug": "gif-maker",
+  "cat": "images",
+  "name": "GIF Maker",
+  "desc": "Animated GIFs from a sequence of images"
+ },
+ {
+  "slug": "favicon-generator",
+  "cat": "images",
+  "name": "Favicon Generator",
+  "desc": "favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter"
+ },
+ {
+  "slug": "text-favicon",
+  "cat": "images",
+  "name": "Letter / Emoji Favicon",
+  "desc": "A favicon from a letter, initials or an emoji"
+ },
+ {
+  "slug": "image-to-ico",
+  "cat": "images",
+  "name": "Image to ICO",
+  "desc": "Convert PNG, JPG or SVG to a multi-size .ico file"
+ },
+ {
+  "slug": "app-icon-generator",
+  "cat": "images",
+  "name": "App Icon Generator",
+  "desc": "Every iOS and Android launcher icon size from one image"
+ },
+ {
+  "slug": "remove-background",
+  "cat": "images",
+  "name": "Remove Solid Background",
+  "desc": "Make plain or white backgrounds transparent, logos, products, signatures"
+ },
+ {
+  "slug": "remove-white-background",
+  "cat": "images",
+  "name": "Remove White Background",
+  "desc": "Turn white pixels transparent, including inside letters"
+ },
+ {
+  "slug": "signature-extractor",
+  "cat": "images",
+  "name": "Signature Extractor",
+  "desc": "Lift a handwritten signature off paper as a transparent PNG"
+ },
+ {
+  "slug": "green-screen-remover",
+  "cat": "images",
+  "name": "Green Screen Remover",
+  "desc": "Chroma-key green or blue backgrounds with spill suppression"
+ },
+ {
+  "slug": "meme-generator",
+  "cat": "images",
+  "name": "Meme Generator",
+  "desc": "Classic top and bottom text on any image"
+ },
+ {
+  "slug": "add-caption",
+  "cat": "images",
+  "name": "Add Caption to Image",
+  "desc": "A clean caption bar above or below an image"
+ },
+ {
+  "slug": "add-text-to-image",
+  "cat": "images",
+  "name": "Add Text to Image",
+  "desc": "Place text with outline, font and position on a photo"
+ },
+ {
+  "slug": "image-to-ascii",
+  "cat": "images",
+  "name": "Image to ASCII Art",
+  "desc": "Text art from an image, plain, Unicode blocks or coloured HTML"
+ },
+ {
+  "slug": "sprite-sheet-generator",
+  "cat": "images",
+  "name": "Sprite Sheet Generator",
+  "desc": "Pack icons or frames into one PNG with CSS and JSON"
+ },
+ {
+  "slug": "placeholder-image",
+  "cat": "images",
+  "name": "Placeholder Image Generator",
+  "desc": "Dummy images of any size as PNG, JPG, WebP or SVG"
+ },
+ {
+  "slug": "image-to-base64",
+  "cat": "images",
+  "name": "Image to Base64",
+  "desc": "Encode an image as a Base64 data URI for HTML or CSS"
+ },
+ {
+  "slug": "batch-images",
+  "cat": "images",
+  "name": "Batch Image Processor",
+  "desc": "Resize, convert and compress many images to a ZIP"
+ },
+ {
+  "slug": "pdf-images",
+  "cat": "images",
+  "name": "Extract PDF Images",
+  "desc": "Save the images embedded inside a PDF"
+ },
+ {
+  "slug": "svg-to-png",
+  "cat": "images",
+  "name": "SVG to PNG",
+  "desc": "Rasterize SVG at any size"
+ },
+ {
+  "slug": "color-blindness-simulator",
+  "cat": "images",
+  "name": "Color Blindness Simulator",
+  "desc": "See images and palettes as people with color vision deficiencies do"
+ },
+ {
+  "slug": "background-generator",
+  "cat": "images",
+  "name": "Background Generator",
+  "desc": "Wallpapers: mesh, gradients, noise and patterns at any size"
+ },
+ {
+  "slug": "mesh-gradient-generator",
+  "cat": "images",
+  "name": "Mesh Gradient Generator",
+  "desc": "Soft, blended multi-color gradients"
+ },
+ {
+  "slug": "pattern-generator",
+  "cat": "images",
+  "name": "Pattern Generator",
+  "desc": "Dots, grids, stripes, waves, checks and geometric patterns"
+ },
+ {
+  "slug": "noise-texture-generator",
+  "cat": "images",
+  "name": "Noise Texture Generator",
+  "desc": "Grainy textures as PNG"
+ },
+ {
+  "slug": "css-pattern-generator",
+  "cat": "images",
+  "name": "CSS Pattern Generator",
+  "desc": "Patterns you can copy as pure CSS backgrounds"
+ },
+ {
+  "slug": "gif-frames",
+  "cat": "images",
+  "name": "GIF Frame Extractor",
+  "desc": "Split an animated GIF into individual frames"
+ },
+ {
+  "slug": "webcam-photo",
+  "cat": "images",
+  "name": "Webcam Photo",
+  "desc": "Take photos with your camera, with a countdown"
+ },
+ {
+  "slug": "pdf-studio",
+  "cat": "pdf",
+  "name": "PDF Studio",
+  "desc": "Edit, organise, annotate and export PDFs in one workspace"
+ },
+ {
+  "slug": "pdf-compress",
+  "cat": "pdf",
+  "name": "Compress PDF",
+  "desc": "Reduce PDF file size locally"
+ },
+ {
+  "slug": "pdf-merge",
+  "cat": "pdf",
+  "name": "Merge PDF",
+  "desc": "Combine several PDFs into one, in any order"
+ },
+ {
+  "slug": "pdf-editor",
+  "cat": "pdf",
+  "name": "PDF Editor",
+  "desc": "Add text, images and signatures, fill forms, organize pages and redact PDFs"
+ },
+ {
+  "slug": "pdf-split",
+  "cat": "pdf",
+  "name": "Split PDF",
+  "desc": "Split by ranges, every page or every N pages"
+ },
+ {
+  "slug": "pdf-unlock",
+  "cat": "pdf",
+  "name": "Unlock PDF",
+  "desc": "Remove a PDF\u2019s password or printing/copying restrictions"
+ },
+ {
+  "slug": "pdf-redact",
+  "cat": "pdf",
+  "name": "Redact PDF (secure)",
+  "desc": "Black out text so it\u2019s truly removed, search or draw, then flatten"
+ },
+ {
+  "slug": "pdf-viewer",
+  "cat": "pdf",
+  "name": "PDF Viewer",
+  "desc": "Fast, private PDF reading with zoom and search"
+ },
+ {
+  "slug": "pdf-extract",
+  "cat": "pdf",
+  "name": "Extract Pages",
+  "desc": "Pick pages and save them as a new PDF"
+ },
+ {
+  "slug": "pdf-delete-pages",
+  "cat": "pdf",
+  "name": "Delete Pages",
+  "desc": "Remove unwanted pages"
+ },
+ {
+  "slug": "pdf-reorder",
+  "cat": "pdf",
+  "name": "Reorder Pages",
+  "desc": "Drag pages into a new order"
+ },
+ {
+  "slug": "pdf-rotate",
+  "cat": "pdf",
+  "name": "Rotate Pages",
+  "desc": "Turn individual pages or all of them"
+ },
+ {
+  "slug": "pdf-duplicate",
+  "cat": "pdf",
+  "name": "Duplicate Pages",
+  "desc": "Copy pages within a document"
+ },
+ {
+  "slug": "pdf-reverse",
+  "cat": "pdf",
+  "name": "Reverse Pages",
+  "desc": "Flip the page order"
+ },
+ {
+  "slug": "pdf-organizer",
+  "cat": "pdf",
+  "name": "Page Organizer",
+  "desc": "Visual page grid for any document"
+ },
+ {
+  "slug": "pdf-annotate",
+  "cat": "pdf",
+  "name": "PDF Annotator",
+  "desc": "Highlight, underline, draw and comment"
+ },
+ {
+  "slug": "pdf-sign",
+  "cat": "pdf",
+  "name": "Sign PDF",
+  "desc": "Draw or type a signature and place it"
+ },
+ {
+  "slug": "pdf-to-text",
+  "cat": "pdf",
+  "name": "PDF to Text",
+  "desc": "Extract the text layer from every page"
+ },
+ {
+  "slug": "pdf-inspector",
+  "cat": "pdf",
+  "name": "PDF Metadata",
+  "desc": "View and edit title, author and document info"
+ },
+ {
+  "slug": "pdf-remove-metadata",
+  "cat": "pdf",
+  "name": "Remove PDF Metadata",
+  "desc": "Strip author, software and XMP metadata"
+ },
+ {
+  "slug": "pdf-size-analyzer",
+  "cat": "pdf",
+  "name": "PDF Size Analyzer",
+  "desc": "See what makes a PDF large: images, fonts, pages"
+ },
+ {
+  "slug": "pdf-watermark",
+  "cat": "pdf",
+  "name": "Add Watermark",
+  "desc": "Stamp text diagonally across pages"
+ },
+ {
+  "slug": "pdf-page-numbers",
+  "cat": "pdf",
+  "name": "Add Page Numbers",
+  "desc": "Number pages with your choice of format and position"
+ },
+ {
+  "slug": "pdf-screenshot",
+  "cat": "pdf",
+  "name": "PDF Screenshot",
+  "desc": "Capture a region of a page as a crisp PNG"
+ },
+ {
+  "slug": "pdf-delete-blank",
+  "cat": "pdf",
+  "name": "Remove Blank Pages",
+  "desc": "Find and drop blank or near-blank pages"
+ },
+ {
+  "slug": "pdf-compare",
+  "cat": "pdf",
+  "name": "Compare PDFs",
+  "desc": "Side-by-side, overlay, blink and difference views with per-page change scores"
+ },
+ {
+  "slug": "pdf-header-footer",
+  "cat": "pdf",
+  "name": "PDF Header & Footer",
+  "desc": "Add file name, dates and page numbers to the top and bottom"
+ },
+ {
+  "slug": "pdf-add-date",
+  "cat": "pdf",
+  "name": "Add Date to PDF",
+  "desc": "Stamp today\u2019s (or any) date on every page"
+ },
+ {
+  "slug": "pdf-bates",
+  "cat": "pdf",
+  "name": "Bates Numbering",
+  "desc": "Sequential legal numbering like ACME-000001"
+ },
+ {
+  "slug": "pdf-flatten",
+  "cat": "pdf",
+  "name": "Flatten PDF Form",
+  "desc": "Turn filled-in form fields into fixed page content"
+ },
+ {
+  "slug": "pdf-structure",
+  "cat": "pdf",
+  "name": "PDF Structure Inspector",
+  "desc": "Version, pages, fonts, attachments, color spaces and annotations"
+ },
+ {
+  "slug": "pdf-page-counter",
+  "cat": "pdf",
+  "name": "PDF Page Counter",
+  "desc": "How many pages: plus paper sizes and orientation"
+ },
+ {
+  "slug": "pdf-page-dimensions",
+  "cat": "pdf",
+  "name": "PDF Page Size & Orientation",
+  "desc": "Exact size, paper name, rotation and boxes for every page"
+ },
+ {
+  "slug": "pdf-version",
+  "cat": "pdf",
+  "name": "PDF Version Checker",
+  "desc": "PDF version, encryption, tagging and fast web view"
+ },
+ {
+  "slug": "pdf-fonts",
+  "cat": "pdf",
+  "name": "PDF Font Inspector",
+  "desc": "Which fonts are used, embedded or substituted"
+ },
+ {
+  "slug": "pdf-attachments",
+  "cat": "pdf",
+  "name": "PDF Attachment Extractor",
+  "desc": "List and save files embedded inside a PDF"
+ },
+ {
+  "slug": "pdf-color-space",
+  "cat": "pdf",
+  "name": "PDF Color Space Inspector",
+  "desc": "Image color spaces (RGB, CMYK, gray) and annotation types"
+ },
+ {
+  "slug": "text-to-pdf",
+  "cat": "pdf",
+  "name": "Text to PDF",
+  "desc": "Turn plain text into a clean, paginated PDF"
+ },
+ {
+  "slug": "markdown-to-pdf",
+  "cat": "pdf",
+  "name": "Markdown to PDF",
+  "desc": "Print Markdown as a styled PDF (any language)"
+ },
+ {
+  "slug": "docx-to-pdf",
+  "cat": "pdf",
+  "name": "Word to PDF",
+  "desc": "Convert Word documents (DOCX) to PDF with selectable text"
+ },
+ {
+  "slug": "pptx-to-pdf",
+  "cat": "pdf",
+  "name": "PowerPoint to PDF",
+  "desc": "Convert PowerPoint slides (PPTX) to a PDF, one slide per page"
+ },
+ {
+  "slug": "html-to-pdf",
+  "cat": "pdf",
+  "name": "HTML to PDF",
+  "desc": "Print sanitized HTML as a PDF via your browser"
+ },
+ {
+  "slug": "pdf-word-counter",
+  "cat": "pdf",
+  "name": "PDF Word Counter",
+  "desc": "Words, characters, reading time and per-page counts"
+ },
+ {
+  "slug": "pdf-to-html",
+  "cat": "pdf",
+  "name": "PDF to HTML",
+  "desc": "Convert the text layer into simple semantic HTML"
+ },
+ {
+  "slug": "pdf-presentation",
+  "cat": "pdf",
+  "name": "PDF Presentation Mode",
+  "desc": "Full-screen slides with keyboard navigation"
+ },
+ {
+  "slug": "pdf-to-webp",
+  "cat": "pdf",
+  "name": "PDF to WebP",
+  "desc": "Render pages as WebP images (where the browser supports it)"
+ },
+ {
+  "slug": "pdf-to-jpg",
+  "cat": "pdf",
+  "name": "PDF to JPG",
+  "desc": "Render pages as JPEG images"
+ },
+ {
+  "slug": "pdf-to-png",
+  "cat": "pdf",
+  "name": "PDF to PNG",
+  "desc": "Render pages as lossless PNG images"
+ },
+ {
+  "slug": "pdf-extract-odd-even",
+  "cat": "pdf",
+  "name": "Extract Odd or Even Pages",
+  "desc": "Split out odd or even pages (e.g. for duplex scans)"
+ },
+ {
+  "slug": "pdf-protect",
+  "cat": "pdf",
+  "name": "Protect PDF",
+  "desc": "Encrypt a PDF with a password (AES-256)"
+ },
+ {
+  "slug": "pdf-change-password",
+  "cat": "pdf",
+  "name": "Change PDF Password",
+  "desc": "Replace the password or permissions of a protected PDF"
+ },
+ {
+  "slug": "pdf-restrict",
+  "cat": "pdf",
+  "name": "Restrict PDF Permissions",
+  "desc": "Block copying, editing or printing without an open password"
+ },
+ {
+  "slug": "pdf-n-up",
+  "cat": "pdf",
+  "name": "N-up PDF (Pages per Sheet)",
+  "desc": "Put 2, 4, 6, 9 or 16 pages on each sheet to save paper"
+ },
+ {
+  "slug": "pdf-booklet",
+  "cat": "pdf",
+  "name": "PDF Booklet Maker",
+  "desc": "Impose pages for printing and folding into a booklet"
+ },
+ {
+  "slug": "pdf-crop",
+  "cat": "pdf",
+  "name": "Crop PDF",
+  "desc": "Trim page margins, with automatic white-space detection"
+ },
+ {
+  "slug": "pdf-resize",
+  "cat": "pdf",
+  "name": "Resize PDF Pages",
+  "desc": "Scale pages to A4, Letter, A3, A5 or Legal"
+ },
+ {
+  "slug": "pdf-margins",
+  "cat": "pdf",
+  "name": "Add Margins to PDF",
+  "desc": "Add white space around pages for binding or notes"
+ },
+ {
+  "slug": "pdf-interleave",
+  "cat": "pdf",
+  "name": "Merge Front & Back Scans",
+  "desc": "Interleave two PDFs: front 1, back 1, front 2\u2026"
+ },
+ {
+  "slug": "csv-studio",
+  "cat": "data",
+  "name": "CSV Studio",
+  "desc": "View, edit, sort, filter and export CSV files"
+ },
+ {
+  "slug": "json-studio",
+  "cat": "data",
+  "name": "JSON Studio",
+  "desc": "Format, validate, explore and transform JSON"
+ },
+ {
+  "slug": "json-formatter",
+  "cat": "data",
+  "name": "JSON Formatter",
+  "desc": "Beautify or minify JSON with your indentation"
+ },
+ {
+  "slug": "mock-data-generator",
+  "cat": "data",
+  "name": "Mock Data Generator",
+  "desc": "Synthetic users, orders and more, JSON, CSV, SQL or TypeScript"
+ },
+ {
+  "slug": "csv-analyzer",
+  "cat": "data",
+  "name": "CSV Analyzer",
+  "desc": "Column types, statistics, distributions and outliers"
+ },
+ {
+  "slug": "csv-cleaner",
+  "cat": "data",
+  "name": "CSV Cleaner",
+  "desc": "Trim, dedupe, rename, split and convert columns"
+ },
+ {
+  "slug": "csv-chart",
+  "cat": "data",
+  "name": "CSV Charts",
+  "desc": "Bar, line, histogram, scatter and pie charts"
+ },
+ {
+  "slug": "csv-duplicates",
+  "cat": "data",
+  "name": "Duplicate Row Finder",
+  "desc": "Count and remove exact duplicate rows"
+ },
+ {
+  "slug": "csv-missing",
+  "cat": "data",
+  "name": "Missing Value Analyzer",
+  "desc": "Find empty cells per column at a glance"
+ },
+ {
+  "slug": "csv-split-column",
+  "cat": "data",
+  "name": "Column Splitter",
+  "desc": "Split one column into several by a delimiter"
+ },
+ {
+  "slug": "csv-merge-columns",
+  "cat": "data",
+  "name": "Column Merger",
+  "desc": "Join columns into one with a separator"
+ },
+ {
+  "slug": "csv-sort-filter",
+  "cat": "data",
+  "name": "Sort & Filter Data",
+  "desc": "Sort by any column and filter rows instantly"
+ },
+ {
+  "slug": "csv-to-json",
+  "cat": "data",
+  "name": "CSV to JSON",
+  "desc": "Turn CSV rows into a JSON array of objects"
+ },
+ {
+  "slug": "json-to-csv",
+  "cat": "data",
+  "name": "JSON to CSV",
+  "desc": "Flatten JSON arrays into a spreadsheet"
+ },
+ {
+  "slug": "json-validator",
+  "cat": "data",
+  "name": "JSON Validator",
+  "desc": "Find syntax errors with exact line and column"
+ },
+ {
+  "slug": "json-viewer",
+  "cat": "data",
+  "name": "JSON Viewer",
+  "desc": "Collapsible tree view for large documents"
+ },
+ {
+  "slug": "json-schema",
+  "cat": "data",
+  "name": "JSON Schema Generator",
+  "desc": "Infer a JSON Schema from sample data"
+ },
+ {
+  "slug": "json-diff",
+  "cat": "data",
+  "name": "JSON Diff",
+  "desc": "Compare two JSON documents, key order ignored"
+ },
+ {
+  "slug": "tsv-to-csv",
+  "cat": "data",
+  "name": "TSV to CSV",
+  "desc": "Tab-separated to comma-separated, with correct quoting"
+ },
+ {
+  "slug": "csv-to-tsv",
+  "cat": "data",
+  "name": "CSV to TSV",
+  "desc": "Comma-separated to tab-separated"
+ },
+ {
+  "slug": "csv-delimiter-converter",
+  "cat": "data",
+  "name": "CSV Delimiter Converter",
+  "desc": "Switch between comma, semicolon, tab and pipe"
+ },
+ {
+  "slug": "csv-validator",
+  "cat": "data",
+  "name": "CSV Validator",
+  "desc": "Find ragged rows, duplicate headers and parse errors"
+ },
+ {
+  "slug": "csv-formatter",
+  "cat": "data",
+  "name": "CSV Formatter",
+  "desc": "Normalize quoting, trim cells and fix line endings"
+ },
+ {
+  "slug": "statistics-calculator",
+  "cat": "data",
+  "name": "Statistics Calculator",
+  "desc": "Mean, median, mode, standard deviation, percentiles and outliers"
+ },
+ {
+  "slug": "standard-deviation",
+  "cat": "data",
+  "name": "Standard Deviation Calculator",
+  "desc": "Sample and population standard deviation and variance"
+ },
+ {
+  "slug": "percentile-calculator",
+  "cat": "data",
+  "name": "Percentile Calculator",
+  "desc": "Quartiles, IQR and P10\u2013P99"
+ },
+ {
+  "slug": "yaml-json",
+  "cat": "data",
+  "name": "YAML \u21c4 JSON",
+  "desc": "Convert between YAML and JSON both ways"
+ },
+ {
+  "slug": "json-minifier",
+  "cat": "data",
+  "name": "JSON Minifier",
+  "desc": "Remove whitespace and see the size saved"
+ },
+ {
+  "slug": "json-sort-keys",
+  "cat": "data",
+  "name": "JSON Sort Keys",
+  "desc": "Alphabetize keys at every level"
+ },
+ {
+  "slug": "json-flatten",
+  "cat": "data",
+  "name": "JSON Flatten",
+  "desc": "Nested objects to dot-path keys"
+ },
+ {
+  "slug": "json-unflatten",
+  "cat": "data",
+  "name": "JSON Unflatten",
+  "desc": "Dot-path keys back to nested JSON"
+ },
+ {
+  "slug": "json-escape",
+  "cat": "data",
+  "name": "JSON Escape",
+  "desc": "Turn text into a JSON string literal"
+ },
+ {
+  "slug": "json-unescape",
+  "cat": "data",
+  "name": "JSON Unescape",
+  "desc": "Turn a JSON string literal back into text"
+ },
+ {
+  "slug": "json-path",
+  "cat": "data",
+  "name": "JSONPath Tester",
+  "desc": "Query JSON with $.store.book[*].title and filters"
+ },
+ {
+  "slug": "json-to-typescript",
+  "cat": "data",
+  "name": "JSON to TypeScript",
+  "desc": "Generate interfaces from a JSON sample"
+ },
+ {
+  "slug": "csv-to-sql",
+  "cat": "data",
+  "name": "CSV to SQL INSERT",
+  "desc": "INSERT statements (and CREATE TABLE) from CSV"
+ },
+ {
+  "slug": "json-to-sql",
+  "cat": "data",
+  "name": "JSON to SQL INSERT",
+  "desc": "INSERT statements from an array of JSON objects"
+ },
+ {
+  "slug": "mock-csv",
+  "cat": "data",
+  "name": "Mock CSV Generator",
+  "desc": "Synthetic CSV datasets from a schema"
+ },
+ {
+  "slug": "regex-tester",
+  "cat": "developer",
+  "name": "Regex Tester",
+  "desc": "Test regular expressions with live match highlighting"
+ },
+ {
+  "slug": "diff-checker",
+  "cat": "developer",
+  "name": "Diff Checker",
+  "desc": "Compare text, JSON or code side by side"
+ },
+ {
+  "slug": "jwt-decoder",
+  "cat": "developer",
+  "name": "JWT Decoder",
+  "desc": "Decode header and claims, verify HMAC signatures"
+ },
+ {
+  "slug": "uuid-generator",
+  "cat": "developer",
+  "name": "UUID Generator",
+  "desc": "Generate UUID v4 and time-ordered v7 IDs"
+ },
+ {
+  "slug": "base64",
+  "cat": "developer",
+  "name": "Base64 Encoder",
+  "desc": "Encode text or files as Base64 and data URLs"
+ },
+ {
+  "slug": "timestamp-converter",
+  "cat": "developer",
+  "name": "Timestamp Converter",
+  "desc": "Unix time, ISO 8601 and time zones"
+ },
+ {
+  "slug": "color-tools",
+  "cat": "developer",
+  "name": "Color Picker",
+  "desc": "Pick and convert HEX, RGB, HSL, HSV and OKLCH"
+ },
+ {
+  "slug": "contrast-checker",
+  "cat": "developer",
+  "name": "Contrast Checker",
+  "desc": "WCAG 2 contrast ratio for text and UI"
+ },
+ {
+  "slug": "url-cleaner",
+  "cat": "developer",
+  "name": "URL Cleaner",
+  "desc": "Strip utm_, fbclid, gclid and other tracking from links"
+ },
+ {
+  "slug": "regex-library",
+  "cat": "developer",
+  "name": "Regex Patterns",
+  "desc": "Ready-made patterns for emails, URLs, dates and more"
+ },
+ {
+  "slug": "base64-decode",
+  "cat": "developer",
+  "name": "Base64 Decoder",
+  "desc": "Decode Base64 back to text or a file"
+ },
+ {
+  "slug": "url-encoder",
+  "cat": "developer",
+  "name": "URL Encoder",
+  "desc": "Percent-encode text and parse query strings"
+ },
+ {
+  "slug": "url-decoder",
+  "cat": "developer",
+  "name": "URL Decoder",
+  "desc": "Decode percent-encoded URLs and parameters"
+ },
+ {
+  "slug": "html-entities",
+  "cat": "developer",
+  "name": "HTML Encoder",
+  "desc": "Escape text as HTML entities"
+ },
+ {
+  "slug": "html-decode",
+  "cat": "developer",
+  "name": "HTML Decoder",
+  "desc": "Turn &amp; and &#x27; back into characters"
+ },
+ {
+  "slug": "hash-generator",
+  "cat": "developer",
+  "name": "Hash Generator",
+  "desc": "SHA-1, SHA-256, SHA-384, SHA-512 and HMAC"
+ },
+ {
+  "slug": "nanoid-generator",
+  "cat": "developer",
+  "name": "Nano ID Generator",
+  "desc": "Short, URL-safe random IDs with custom alphabets"
+ },
+ {
+  "slug": "sql-formatter",
+  "cat": "developer",
+  "name": "SQL Formatter",
+  "desc": "Format and highlight SQL for many dialects"
+ },
+ {
+  "slug": "sql-minifier",
+  "cat": "developer",
+  "name": "SQL Minifier",
+  "desc": "Collapse SQL onto a single line"
+ },
+ {
+  "slug": "yaml-formatter",
+  "cat": "developer",
+  "name": "YAML Formatter",
+  "desc": "Validate and format YAML, convert to JSON"
+ },
+ {
+  "slug": "xml-formatter",
+  "cat": "developer",
+  "name": "XML Formatter",
+  "desc": "Pretty-print, minify and validate XML"
+ },
+ {
+  "slug": "xml-validator",
+  "cat": "developer",
+  "name": "XML Validator",
+  "desc": "Check that XML is well-formed"
+ },
+ {
+  "slug": "cron-helper",
+  "cat": "developer",
+  "name": "Cron Expression Helper",
+  "desc": "Explain cron schedules and preview next runs"
+ },
+ {
+  "slug": "http-status",
+  "cat": "developer",
+  "name": "HTTP Status Codes",
+  "desc": "Every status code with meaning and usage"
+ },
+ {
+  "slug": "mime-lookup",
+  "cat": "developer",
+  "name": "MIME Type Lookup",
+  "desc": "Find the MIME type for an extension, or the reverse"
+ },
+ {
+  "slug": "user-agent",
+  "cat": "developer",
+  "name": "User-Agent Inspector",
+  "desc": "Parse browser, engine, OS and device from a UA string"
+ },
+ {
+  "slug": "browser-info",
+  "cat": "developer",
+  "name": "Browser Info",
+  "desc": "Screen, features and capabilities of this browser"
+ },
+ {
+  "slug": "keyboard-tester",
+  "cat": "developer",
+  "name": "Keyboard Inspector",
+  "desc": "See key, code and modifiers for any keypress, plus app shortcuts"
+ },
+ {
+  "slug": "hex-encoder",
+  "cat": "developer",
+  "name": "Hex Encoder",
+  "desc": "Text to hexadecimal UTF-8 bytes"
+ },
+ {
+  "slug": "hex-decoder",
+  "cat": "developer",
+  "name": "Hex Decoder",
+  "desc": "Hexadecimal bytes back to text"
+ },
+ {
+  "slug": "binary-converter",
+  "cat": "developer",
+  "name": "Text \u21c4 Binary",
+  "desc": "Text to 8-bit binary and back"
+ },
+ {
+  "slug": "ascii-converter",
+  "cat": "developer",
+  "name": "Text \u21c4 ASCII Codes",
+  "desc": "Characters to decimal byte values and back"
+ },
+ {
+  "slug": "octal-converter",
+  "cat": "developer",
+  "name": "Text \u21c4 Octal",
+  "desc": "Characters to octal byte values"
+ },
+ {
+  "slug": "unicode-converter",
+  "cat": "developer",
+  "name": "Unicode Escape Converter",
+  "desc": "Text \u21c4 \\u escapes, code points and back"
+ },
+ {
+  "slug": "code-point-converter",
+  "cat": "developer",
+  "name": "Text \u21c4 Unicode Code Points",
+  "desc": "U+0041 notation for every character"
+ },
+ {
+  "slug": "base32-encoder",
+  "cat": "developer",
+  "name": "Base32 Encode / Decode",
+  "desc": "RFC 4648 Base32 (used by TOTP secrets)"
+ },
+ {
+  "slug": "rot13",
+  "cat": "developer",
+  "name": "ROT13",
+  "desc": "The classic letter-rotation cipher"
+ },
+ {
+  "slug": "morse-code",
+  "cat": "developer",
+  "name": "Morse Code Translator",
+  "desc": "Text \u21c4 Morse code"
+ },
+ {
+  "slug": "unicode-inspector",
+  "cat": "developer",
+  "name": "Unicode Character Inspector",
+  "desc": "Code point, UTF-8/16 bytes and type of every character"
+ },
+ {
+  "slug": "url-parser",
+  "cat": "developer",
+  "name": "URL Parser",
+  "desc": "Break a URL into protocol, host, path, query and fragment"
+ },
+ {
+  "slug": "utm-cleaner",
+  "cat": "developer",
+  "name": "UTM Cleaner",
+  "desc": "Remove UTM campaign parameters from a link"
+ },
+ {
+  "slug": "query-string-builder",
+  "cat": "developer",
+  "name": "Query String Builder",
+  "desc": "Build properly encoded ?key=value strings"
+ },
+ {
+  "slug": "query-string-parser",
+  "cat": "developer",
+  "name": "Query String Parser",
+  "desc": "See every parameter in a URL, decoded"
+ },
+ {
+  "slug": "utm-builder",
+  "cat": "developer",
+  "name": "UTM Link Builder",
+  "desc": "Campaign URLs with utm_source, medium and campaign"
+ },
+ {
+  "slug": "http-client",
+  "cat": "developer",
+  "name": "HTTP Client",
+  "desc": "Send GET, POST, PUT, PATCH and DELETE requests from your browser"
+ },
+ {
+  "slug": "curl-converter",
+  "cat": "developer",
+  "name": "cURL Converter",
+  "desc": "Turn a cURL command into fetch, Axios, Python, Go or PHP"
+ },
+ {
+  "slug": "curl-generator",
+  "cat": "developer",
+  "name": "cURL Generator",
+  "desc": "Build a cURL command from a request form"
+ },
+ {
+  "slug": "fetch-generator",
+  "cat": "developer",
+  "name": "fetch() Code Generator",
+  "desc": "JavaScript fetch code for any request"
+ },
+ {
+  "slug": "axios-generator",
+  "cat": "developer",
+  "name": "Axios Code Generator",
+  "desc": "Axios request code for any request"
+ },
+ {
+  "slug": "httpie-generator",
+  "cat": "developer",
+  "name": "HTTPie Command Generator",
+  "desc": "HTTPie commands for any request"
+ },
+ {
+  "slug": "http-headers-reference",
+  "cat": "developer",
+  "name": "HTTP Headers Reference",
+  "desc": "What every common request and response header does"
+ },
+ {
+  "slug": "git-commands",
+  "cat": "developer",
+  "name": "Git Command Reference",
+  "desc": "Everyday git commands, with undo recipes"
+ },
+ {
+  "slug": "ascii-table",
+  "cat": "developer",
+  "name": "ASCII Table",
+  "desc": "All 128 ASCII characters with decimal, hex, octal and binary"
+ },
+ {
+  "slug": "gitignore-generator",
+  "cat": "developer",
+  "name": "Gitignore Generator",
+  "desc": "Combine templates for Node, Python, Go, Rust, Next.js, IDEs and OSes"
+ },
+ {
+  "slug": "conventional-commit",
+  "cat": "developer",
+  "name": "Conventional Commit Builder",
+  "desc": "Well-formed commit messages with type, scope and breaking changes"
+ },
+ {
+  "slug": "git-branch-name",
+  "cat": "developer",
+  "name": "Git Branch Name Generator",
+  "desc": "Clean branch names from a ticket and description"
+ },
+ {
+  "slug": "semver-calculator",
+  "cat": "developer",
+  "name": "SemVer Calculator",
+  "desc": "Parse, compare and bump versions; check npm ranges"
+ },
+ {
+  "slug": "semver-parser",
+  "cat": "developer",
+  "name": "SemVer Parser",
+  "desc": "Major, minor, patch, pre-release and build parts"
+ },
+ {
+  "slug": "github-url-parser",
+  "cat": "developer",
+  "name": "GitHub URL Parser",
+  "desc": "Owner, repo, branch and path, plus raw, clone and ZIP links"
+ },
+ {
+  "slug": "sql-insert-generator",
+  "cat": "developer",
+  "name": "SQL INSERT Generator",
+  "desc": "Batch INSERTs for PostgreSQL, MySQL, SQLite and SQL Server"
+ },
+ {
+  "slug": "sql-in-clause",
+  "cat": "developer",
+  "name": "SQL IN Clause Generator",
+  "desc": "Turn a list of values into IN (\u2026)"
+ },
+ {
+  "slug": "mock-json",
+  "cat": "developer",
+  "name": "Mock JSON Generator",
+  "desc": "Synthetic JSON records from a schema"
+ },
+ {
+  "slug": "html-formatter",
+  "cat": "developer",
+  "name": "HTML Formatter",
+  "desc": "Beautify HTML with consistent indentation"
+ },
+ {
+  "slug": "html-minifier",
+  "cat": "developer",
+  "name": "HTML Minifier",
+  "desc": "Remove whitespace and comments from HTML"
+ },
+ {
+  "slug": "css-formatter",
+  "cat": "developer",
+  "name": "CSS Formatter",
+  "desc": "Beautify CSS rules and media queries"
+ },
+ {
+  "slug": "css-minifier",
+  "cat": "developer",
+  "name": "CSS Minifier",
+  "desc": "Smaller CSS with strings and comments handled safely"
+ },
+ {
+  "slug": "html-playground",
+  "cat": "developer",
+  "name": "HTML / CSS / JS Playground",
+  "desc": "Write code and see it run in a locked-down sandbox"
+ },
+ {
+  "slug": "css-playground",
+  "cat": "developer",
+  "name": "CSS Playground",
+  "desc": "Try CSS against live HTML"
+ },
+ {
+  "slug": "javascript-playground",
+  "cat": "developer",
+  "name": "JavaScript Playground",
+  "desc": "Run JavaScript with a console, no network access"
+ },
+ {
+  "slug": "regex-escape",
+  "cat": "developer",
+  "name": "Regex Escape",
+  "desc": "Escape special characters so text matches literally"
+ },
+ {
+  "slug": "regex-splitter",
+  "cat": "developer",
+  "name": "Regex Splitter",
+  "desc": "Split text on a regular expression"
+ },
+ {
+  "slug": "regex-match-extractor",
+  "cat": "developer",
+  "name": "Regex Match Extractor",
+  "desc": "Pull every match or capture group into a list"
+ },
+ {
+  "slug": "jwt-generator",
+  "cat": "developer",
+  "name": "JWT Generator / Signer",
+  "desc": "Sign JWTs with HS256, RS256, PS256, ES256 or EdDSA"
+ },
+ {
+  "slug": "subnet-calculator",
+  "cat": "developer",
+  "name": "Subnet / CIDR Calculator",
+  "desc": "Network, broadcast, host range and mask for any IPv4 CIDR"
+ },
+ {
+  "slug": "cidr-splitter",
+  "cat": "developer",
+  "name": "Subnet Splitter",
+  "desc": "Divide a network into equal smaller subnets"
+ },
+ {
+  "slug": "ip-range-to-cidr",
+  "cat": "developer",
+  "name": "IP Range to CIDR",
+  "desc": "The smallest set of CIDR blocks covering a range"
+ },
+ {
+  "slug": "ipv6-calculator",
+  "cat": "developer",
+  "name": "IPv6 Calculator",
+  "desc": "Compress, expand and analyse IPv6 addresses and prefixes"
+ },
+ {
+  "slug": "ip-converter",
+  "cat": "developer",
+  "name": "IP Address Converter",
+  "desc": "IPv4 as integer, hex, binary and IPv4-mapped IPv6"
+ },
+ {
+  "slug": "chmod-calculator",
+  "cat": "developer",
+  "name": "chmod Calculator",
+  "desc": "Unix permissions: checkboxes, octal, symbolic and umask"
+ },
+ {
+  "slug": "code-to-image",
+  "cat": "developer",
+  "name": "Code to Image",
+  "desc": "Beautiful highlighted code screenshots for slides and posts"
+ },
+ {
+  "slug": "unix-timestamp",
+  "cat": "developer",
+  "name": "Unix Timestamp",
+  "desc": "Current epoch time and conversions"
+ },
+ {
+  "slug": "camel-case",
+  "cat": "developer",
+  "name": "camelCase",
+  "desc": "Convert text to camelCase"
+ },
+ {
+  "slug": "pascal-case",
+  "cat": "developer",
+  "name": "PascalCase",
+  "desc": "Convert text to PascalCase"
+ },
+ {
+  "slug": "snake-case",
+  "cat": "developer",
+  "name": "snake_case",
+  "desc": "Convert text to snake_case"
+ },
+ {
+  "slug": "kebab-case",
+  "cat": "developer",
+  "name": "kebab-case",
+  "desc": "Convert text to kebab-case"
+ },
+ {
+  "slug": "slug-generator",
+  "cat": "developer",
+  "name": "Slug Generator",
+  "desc": "Turn titles into clean URL slugs"
+ },
+ {
+  "slug": "whitespace-visualizer",
+  "cat": "developer",
+  "name": "Whitespace Visualizer",
+  "desc": "Reveal tabs, NBSPs and invisible characters"
+ },
+ {
+  "slug": "constant-case",
+  "cat": "developer",
+  "name": "CONSTANT_CASE",
+  "desc": "Convert text to CONSTANT_CASE"
+ },
+ {
+  "slug": "dot-case",
+  "cat": "developer",
+  "name": "dot.case",
+  "desc": "Convert text to dot.case"
+ },
+ {
+  "slug": "path-case",
+  "cat": "developer",
+  "name": "path/case",
+  "desc": "Convert text to path/case"
+ },
+ {
+  "slug": "lowercase",
+  "cat": "developer",
+  "name": "lowercase",
+  "desc": "Convert text to lowercase"
+ },
+ {
+  "slug": "uppercase",
+  "cat": "developer",
+  "name": "UPPERCASE",
+  "desc": "Convert text to UPPERCASE"
+ },
+ {
+  "slug": "title-case",
+  "cat": "developer",
+  "name": "Title Case",
+  "desc": "Convert text to Title Case"
+ },
+ {
+  "slug": "sentence-case",
+  "cat": "developer",
+  "name": "Sentence case",
+  "desc": "Convert text to Sentence case"
+ },
+ {
+  "slug": "clamp-generator",
+  "cat": "developer",
+  "name": "CSS clamp() Generator",
+  "desc": "Fluid font sizes and spacing between two viewport widths"
+ },
+ {
+  "slug": "hex-viewer",
+  "cat": "developer",
+  "name": "Hex Viewer",
+  "desc": "Raw bytes of any file in hex and ASCII, with search and an inspector"
+ },
+ {
+  "slug": "px-to-rem",
+  "cat": "developer",
+  "name": "px \u21c4 rem / em Converter",
+  "desc": "Pixels to rem and em (and back) for any root size"
+ },
+ {
+  "slug": "viewport-calculator",
+  "cat": "developer",
+  "name": "Viewport Unit Calculator",
+  "desc": "vw, vh, vmin and vmax to pixels"
+ },
+ {
+  "slug": "grid-calculator",
+  "cat": "developer",
+  "name": "8px Grid Calculator",
+  "desc": "Snap sizes to an 8-point (or any) grid"
+ },
+ {
+  "slug": "golden-ratio",
+  "cat": "developer",
+  "name": "Golden Ratio Calculator",
+  "desc": "Split a size by \u03c6 and build a golden type scale"
+ },
+ {
+  "slug": "number-base-converter",
+  "cat": "developer",
+  "name": "Number Base Converter",
+  "desc": "Binary, octal, decimal, hex and any base 2\u201336, any size"
+ },
+ {
+  "slug": "random-string",
+  "cat": "developer",
+  "name": "Random String Generator",
+  "desc": "Random strings from any character set"
+ },
+ {
+  "slug": "secret-generator",
+  "cat": "developer",
+  "name": "Secret Key Generator",
+  "desc": "256-bit keys as hex, Base64 or Base64URL"
+ },
+ {
+  "slug": "file-hash",
+  "cat": "developer",
+  "name": "File Hash / Checksum",
+  "desc": "SHA-256, SHA-384, SHA-512 and SHA-1 of any file, verify downloads"
+ },
+ {
+  "slug": "totp-generator",
+  "cat": "developer",
+  "name": "2FA Code Generator (TOTP)",
+  "desc": "Live authenticator codes from a secret or otpauth:// link, plus setup QR codes"
+ },
+ {
+  "slug": "key-pair-generator",
+  "cat": "developer",
+  "name": "Key Pair Generator",
+  "desc": "Ed25519, RSA and ECDSA keys as OpenSSH, PEM and JWK"
+ },
+ {
+  "slug": "ssh-key-generator",
+  "cat": "developer",
+  "name": "SSH Key Generator",
+  "desc": "id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub"
+ },
+ {
+  "slug": "rsa-key-generator",
+  "cat": "developer",
+  "name": "RSA Key Generator",
+  "desc": "2048\u20134096-bit RSA keys in PEM (SPKI / PKCS#8)"
+ },
+ {
+  "slug": "og-image-maker",
+  "cat": "developer",
+  "name": "Open Graph Image (1200\u00d7630)",
+  "desc": "Link-preview images for websites and blogs"
+ },
+ {
+  "slug": "markdown-editor",
+  "cat": "text",
+  "name": "Markdown Editor",
+  "desc": "Write Markdown with a live preview and export"
+ },
+ {
+  "slug": "text-cleaner",
+  "cat": "text",
+  "name": "Text Cleaner",
+  "desc": "Trim, dedupe, sort and clean up messy text"
+ },
+ {
+  "slug": "word-counter",
+  "cat": "text",
+  "name": "Word Counter",
+  "desc": "Count words as you type or paste"
+ },
+ {
+  "slug": "case-converter",
+  "cat": "text",
+  "name": "Case Converter",
+  "desc": "UPPER, lower, Title, Sentence and code cases"
+ },
+ {
+  "slug": "markdown-preview",
+  "cat": "text",
+  "name": "Markdown Preview",
+  "desc": "Render a Markdown file full-width"
+ },
+ {
+  "slug": "text-analyzer",
+  "cat": "text",
+  "name": "Text Analyzer",
+  "desc": "Words, sentences, paragraphs, reading time"
+ },
+ {
+  "slug": "character-counter",
+  "cat": "text",
+  "name": "Character Counter",
+  "desc": "Characters with and without spaces, bytes"
+ },
+ {
+  "slug": "reading-time",
+  "cat": "text",
+  "name": "Reading Time",
+  "desc": "Estimate reading and speaking time"
+ },
+ {
+  "slug": "remove-duplicate-lines",
+  "cat": "text",
+  "name": "Remove Duplicate Lines",
+  "desc": "Keep the first of every repeated line"
+ },
+ {
+  "slug": "sort-lines",
+  "cat": "text",
+  "name": "Sort Lines",
+  "desc": "Alphabetical, natural or by length"
+ },
+ {
+  "slug": "reverse-lines",
+  "cat": "text",
+  "name": "Reverse Lines",
+  "desc": "Flip the order of lines"
+ },
+ {
+  "slug": "remove-empty-lines",
+  "cat": "text",
+  "name": "Remove Empty Lines",
+  "desc": "Delete blank lines"
+ },
+ {
+  "slug": "extract-urls",
+  "cat": "text",
+  "name": "Extract URLs",
+  "desc": "Pull every link out of text"
+ },
+ {
+  "slug": "extract-emails",
+  "cat": "text",
+  "name": "Extract Emails",
+  "desc": "Find every email address"
+ },
+ {
+  "slug": "extract-hashtags",
+  "cat": "text",
+  "name": "Extract Hashtags",
+  "desc": "Collect #hashtags from posts"
+ },
+ {
+  "slug": "extract-mentions",
+  "cat": "text",
+  "name": "Extract Mentions",
+  "desc": "Collect @mentions from posts"
+ },
+ {
+  "slug": "lorem-ipsum",
+  "cat": "text",
+  "name": "Lorem Ipsum",
+  "desc": "Placeholder paragraphs, sentences or words"
+ },
+ {
+  "slug": "text-diff",
+  "cat": "text",
+  "name": "Text Diff",
+  "desc": "Compare two versions of any text"
+ },
+ {
+  "slug": "find-replace",
+  "cat": "text",
+  "name": "Find & Replace",
+  "desc": "Replace text with plain or regex search"
+ },
+ {
+  "slug": "line-numbers",
+  "cat": "text",
+  "name": "Line Numbers",
+  "desc": "Add or remove line numbers"
+ },
+ {
+  "slug": "markdown-to-html",
+  "cat": "text",
+  "name": "Markdown to HTML",
+  "desc": "Convert Markdown to clean, sanitized HTML"
+ },
+ {
+  "slug": "html-to-markdown",
+  "cat": "text",
+  "name": "HTML to Markdown",
+  "desc": "Convert HTML (sanitized first) into Markdown"
+ },
+ {
+  "slug": "markdown-toc",
+  "cat": "text",
+  "name": "Markdown TOC Generator",
+  "desc": "Table of contents with GitHub-style anchors"
+ },
+ {
+  "slug": "markdown-link-extractor",
+  "cat": "text",
+  "name": "Markdown Link Extractor",
+  "desc": "Every link, image and reference in a Markdown file"
+ },
+ {
+  "slug": "markdown-formatter",
+  "cat": "text",
+  "name": "Markdown Formatter",
+  "desc": "Consistent headings, bullets and spacing"
+ },
+ {
+  "slug": "duplicate-word-finder",
+  "cat": "text",
+  "name": "Duplicate Word Finder",
+  "desc": "Overused words and accidental doubles like \u201cthe the\u201d"
+ },
+ {
+  "slug": "repeated-phrase-finder",
+  "cat": "text",
+  "name": "Repeated Phrase Finder",
+  "desc": "Phrases you used more than once"
+ },
+ {
+  "slug": "shuffle-lines",
+  "cat": "text",
+  "name": "Shuffle Lines",
+  "desc": "Randomize the order of lines"
+ },
+ {
+  "slug": "trim-whitespace",
+  "cat": "text",
+  "name": "Trim Whitespace",
+  "desc": "Remove spaces at the start and end of every line"
+ },
+ {
+  "slug": "remove-extra-spaces",
+  "cat": "text",
+  "name": "Remove Extra Spaces",
+  "desc": "Collapse runs of spaces into one"
+ },
+ {
+  "slug": "strip-html-tags",
+  "cat": "text",
+  "name": "Strip HTML Tags",
+  "desc": "Plain text from HTML markup"
+ },
+ {
+  "slug": "smart-quotes",
+  "cat": "text",
+  "name": "Smart Quotes to Straight",
+  "desc": "Replace curly quotes and apostrophes with straight ones"
+ },
+ {
+  "slug": "extract-numbers",
+  "cat": "text",
+  "name": "Extract Numbers",
+  "desc": "Pull every number out of text"
+ },
+ {
+  "slug": "extract-phone-numbers",
+  "cat": "text",
+  "name": "Extract Phone Numbers",
+  "desc": "Find phone numbers in text"
+ },
+ {
+  "slug": "sentence-counter",
+  "cat": "text",
+  "name": "Sentence Counter",
+  "desc": "Sentences, average length and readability"
+ },
+ {
+  "slug": "paragraph-counter",
+  "cat": "text",
+  "name": "Paragraph Counter",
+  "desc": "How many paragraphs, words per paragraph"
+ },
+ {
+  "slug": "line-counter",
+  "cat": "text",
+  "name": "Line Counter",
+  "desc": "Lines, blank lines and the longest line"
+ },
+ {
+  "slug": "markdown-diff",
+  "cat": "text",
+  "name": "Markdown Diff",
+  "desc": "Compare two Markdown documents line by line"
+ },
+ {
+  "slug": "fancy-text-generator",
+  "cat": "text",
+  "name": "Fancy Text Generator",
+  "desc": "30 Unicode styles: bold, script, bubbles, upside-down, that paste anywhere"
+ },
+ {
+  "slug": "bold-text-generator",
+  "cat": "text",
+  "name": "Bold Text Generator",
+  "desc": "\ud835\udc01\ud835\udc28\ud835\udc25\ud835\udc1d Unicode text for posts and bios"
+ },
+ {
+  "slug": "italic-text-generator",
+  "cat": "text",
+  "name": "Italic Text Generator",
+  "desc": "\ud835\ude10\ud835\ude35\ud835\ude22\ud835\ude2d\ud835\ude2a\ud835\ude24 Unicode text that pastes anywhere"
+ },
+ {
+  "slug": "cursive-text-generator",
+  "cat": "text",
+  "name": "Cursive Text Generator",
+  "desc": "\ud835\udcae\ud835\udcb8\ud835\udcc7\ud835\udcbe\ud835\udcc5\ud835\udcc9 and cursive Unicode letters"
+ },
+ {
+  "slug": "strikethrough-text",
+  "cat": "text",
+  "name": "Strikethrough Text",
+  "desc": "S\u0336t\u0336r\u0336i\u0336k\u0336e\u0336 through text with combining marks"
+ },
+ {
+  "slug": "upside-down-text",
+  "cat": "text",
+  "name": "Upside Down Text",
+  "desc": "Flip text upside down (\u0287x\u01dd\u0287 u\u028dop \u01ddp\u0131sdn)"
+ },
+ {
+  "slug": "small-caps-text",
+  "cat": "text",
+  "name": "Small Caps Text",
+  "desc": "s\u1d0d\u1d00\u029f\u029f \u1d04\u1d00\u1d18s Unicode text"
+ },
+ {
+  "slug": "bubble-text",
+  "cat": "text",
+  "name": "Bubble Text",
+  "desc": "\u24b8\u24d8\u24e1\u24d2\u24db\u24d4\u24d3 and squared letters"
+ },
+ {
+  "slug": "fancy-to-plain-text",
+  "cat": "text",
+  "name": "Fancy Text to Plain Text",
+  "desc": "Turn Unicode-styled text back into normal letters"
+ },
+ {
+  "slug": "text-redactor",
+  "cat": "text",
+  "name": "Text Redactor",
+  "desc": "Black out emails, phone numbers, cards and names"
+ },
+ {
+  "slug": "encrypt-text",
+  "cat": "text",
+  "name": "Encrypt Text",
+  "desc": "Turn a message into password-protected Base64"
+ },
+ {
+  "slug": "decrypt-text",
+  "cat": "text",
+  "name": "Decrypt Text",
+  "desc": "Read a message encrypted with Encrypt Text"
+ },
+ {
+  "slug": "gradient-generator",
+  "cat": "design",
+  "name": "Gradient Generator",
+  "desc": "Linear, radial and conic CSS gradients"
+ },
+ {
+  "slug": "svg-tools",
+  "cat": "design",
+  "name": "SVG Viewer",
+  "desc": "Preview and inspect SVG safely"
+ },
+ {
+  "slug": "palette-generator",
+  "cat": "design",
+  "name": "Palette Generator",
+  "desc": "Harmonies, shades, tints and full scales"
+ },
+ {
+  "slug": "css-shadow",
+  "cat": "design",
+  "name": "Shadow Generator",
+  "desc": "Layered CSS box-shadows with live preview"
+ },
+ {
+  "slug": "border-radius",
+  "cat": "design",
+  "name": "Border Radius",
+  "desc": "Per-corner border-radius CSS"
+ },
+ {
+  "slug": "type-scale",
+  "cat": "design",
+  "name": "Type Scale",
+  "desc": "Modular typographic scale as CSS"
+ },
+ {
+  "slug": "font-pairing",
+  "cat": "design",
+  "name": "Font Pairing",
+  "desc": "Try heading and body font combinations"
+ },
+ {
+  "slug": "font-inspector",
+  "cat": "design",
+  "name": "Font Preview",
+  "desc": "Preview local font files and type specimens"
+ },
+ {
+  "slug": "svg-optimizer",
+  "cat": "design",
+  "name": "SVG Optimizer",
+  "desc": "Minify SVG and strip editor metadata"
+ },
+ {
+  "slug": "svg-inspector",
+  "cat": "design",
+  "name": "SVG Inspector",
+  "desc": "viewBox, dimensions, elements and safety report"
+ },
+ {
+  "slug": "spacing-calculator",
+  "cat": "design",
+  "name": "Spacing Calculator",
+  "desc": "px \u21c4 rem and spacing scales as CSS tokens"
+ },
+ {
+  "slug": "text-shadow-generator",
+  "cat": "design",
+  "name": "Text Shadow Generator",
+  "desc": "Layered, 3D and neo-brutal text shadows"
+ },
+ {
+  "slug": "glassmorphism-generator",
+  "cat": "design",
+  "name": "Glassmorphism Generator",
+  "desc": "Frosted-glass cards with backdrop blur"
+ },
+ {
+  "slug": "neumorphism-generator",
+  "cat": "design",
+  "name": "Neumorphism Generator",
+  "desc": "Soft UI surfaces: flat, concave, convex, pressed"
+ },
+ {
+  "slug": "neo-brutalism-generator",
+  "cat": "design",
+  "name": "Neo-Brutalism Generator",
+  "desc": "Thick borders, hard shadows and tactile states"
+ },
+ {
+  "slug": "css-button-generator",
+  "cat": "design",
+  "name": "CSS Button Generator",
+  "desc": "Solid, outline, soft and neo-brutal buttons with hover states"
+ },
+ {
+  "slug": "css-blob-generator",
+  "cat": "design",
+  "name": "CSS Blob Generator",
+  "desc": "Organic blob shapes with pure border-radius"
+ },
+ {
+  "slug": "css-noise-generator",
+  "cat": "design",
+  "name": "CSS Noise Generator",
+  "desc": "Grain texture as a tiny inline SVG"
+ },
+ {
+  "slug": "responsive-font-calculator",
+  "cat": "design",
+  "name": "Responsive Font Calculator",
+  "desc": "Font size that scales with the viewport, as clamp()"
+ },
+ {
+  "slug": "aspect-ratio",
+  "cat": "design",
+  "name": "Aspect Ratio Calculator",
+  "desc": "Calculate and scale dimensions by ratio"
+ },
+ {
+  "slug": "dpi-calculator",
+  "cat": "design",
+  "name": "DPI & Print Size",
+  "desc": "Pixels, inches and DPI for printing"
+ },
+ {
+  "slug": "file-inspector",
+  "cat": "files",
+  "name": "File Inspector",
+  "desc": "See type, size, hashes and header bytes of any file"
+ },
+ {
+  "slug": "zip-tool",
+  "cat": "files",
+  "name": "ZIP Tool",
+  "desc": "Open, extract and create ZIP archives"
+ },
+ {
+  "slug": "zip-create",
+  "cat": "files",
+  "name": "ZIP Creator",
+  "desc": "Bundle files and folders into a ZIP"
+ },
+ {
+  "slug": "file-type-detector",
+  "cat": "files",
+  "name": "File Type Detector",
+  "desc": "Identify a file by its contents, not its name"
+ },
+ {
+  "slug": "file-size-analyzer",
+  "cat": "files",
+  "name": "File Size Analyzer",
+  "desc": "See what takes up space in a folder"
+ },
+ {
+  "slug": "batch-rename",
+  "cat": "files",
+  "name": "Batch Rename",
+  "desc": "Rename many files with patterns, then download as ZIP"
+ },
+ {
+  "slug": "duplicate-files",
+  "cat": "files",
+  "name": "Duplicate File Finder",
+  "desc": "Find identical files by content hash"
+ },
+ {
+  "slug": "file-compare",
+  "cat": "files",
+  "name": "File Compare",
+  "desc": "Check whether two files are byte-for-byte identical"
+ },
+ {
+  "slug": "folder-inspector",
+  "cat": "files",
+  "name": "Folder Overview",
+  "desc": "Count files by type across a dropped folder"
+ },
+ {
+  "slug": "zip-browser",
+  "cat": "files",
+  "name": "Archive Browser",
+  "desc": "Look inside ZIP files without extracting"
+ },
+ {
+  "slug": "encrypt-file",
+  "cat": "files",
+  "name": "Encrypt File",
+  "desc": "Lock any file with a password (AES-256-GCM)"
+ },
+ {
+  "slug": "decrypt-file",
+  "cat": "files",
+  "name": "Decrypt File",
+  "desc": "Open a .enc file encrypted with Encrypt File"
+ },
+ {
+  "slug": "unit-converter",
+  "cat": "utilities",
+  "name": "Unit Converter",
+  "desc": "Length, mass, temperature, data, speed and more"
+ },
+ {
+  "slug": "compound-interest",
+  "cat": "utilities",
+  "name": "Compound Interest",
+  "desc": "Growth with contributions, year by year"
+ },
+ {
+  "slug": "qr-generator",
+  "cat": "utilities",
+  "name": "QR Code Generator",
+  "desc": "Links, text, Wi-Fi, contacts and more, PNG or SVG"
+ },
+ {
+  "slug": "length-converter",
+  "cat": "utilities",
+  "name": "Length Converter",
+  "desc": "Convert length units instantly"
+ },
+ {
+  "slug": "weight-converter",
+  "cat": "utilities",
+  "name": "Weight Converter",
+  "desc": "Convert weight units instantly"
+ },
+ {
+  "slug": "temperature-converter",
+  "cat": "utilities",
+  "name": "Temperature Converter",
+  "desc": "Convert temperature units instantly"
+ },
+ {
+  "slug": "speed-converter",
+  "cat": "utilities",
+  "name": "Speed Converter",
+  "desc": "Convert speed units instantly"
+ },
+ {
+  "slug": "area-converter",
+  "cat": "utilities",
+  "name": "Area Converter",
+  "desc": "Convert area units instantly"
+ },
+ {
+  "slug": "volume-converter",
+  "cat": "utilities",
+  "name": "Volume Converter",
+  "desc": "Convert volume units instantly"
+ },
+ {
+  "slug": "bytes-converter",
+  "cat": "utilities",
+  "name": "Bytes Converter",
+  "desc": "Convert bytes units instantly"
+ },
+ {
+  "slug": "percentage-calculator",
+  "cat": "utilities",
+  "name": "Percentage Calculator",
+  "desc": "Percent of, what percent, change and difference"
+ },
+ {
+  "slug": "percentage-change",
+  "cat": "utilities",
+  "name": "Percentage Change",
+  "desc": "Increase or decrease between two values"
+ },
+ {
+  "slug": "ratio-calculator",
+  "cat": "utilities",
+  "name": "Ratio Calculator",
+  "desc": "Simplify ratios and solve a : b = c : x"
+ },
+ {
+  "slug": "cagr-calculator",
+  "cat": "utilities",
+  "name": "CAGR Calculator",
+  "desc": "Compound annual growth rate between two values"
+ },
+ {
+  "slug": "loan-calculator",
+  "cat": "utilities",
+  "name": "Loan Calculator",
+  "desc": "Monthly payment, total interest and amortization"
+ },
+ {
+  "slug": "emi-calculator",
+  "cat": "utilities",
+  "name": "EMI Calculator",
+  "desc": "Equated monthly installment for any loan"
+ },
+ {
+  "slug": "discount-calculator",
+  "cat": "utilities",
+  "name": "Discount Calculator",
+  "desc": "Sale price, savings and stacked discounts"
+ },
+ {
+  "slug": "tip-calculator",
+  "cat": "utilities",
+  "name": "Tip Calculator",
+  "desc": "Tip and split the bill"
+ },
+ {
+  "slug": "time-calculator",
+  "cat": "utilities",
+  "name": "Time Calculator",
+  "desc": "Add and subtract hours, minutes and seconds"
+ },
+ {
+  "slug": "date-difference",
+  "cat": "utilities",
+  "name": "Date Difference",
+  "desc": "Days, weeks and business days between dates"
+ },
+ {
+  "slug": "timezone-converter",
+  "cat": "utilities",
+  "name": "Time Zone Converter",
+  "desc": "Compare a moment across time zones"
+ },
+ {
+  "slug": "resolution-calculator",
+  "cat": "utilities",
+  "name": "Resolution Calculator",
+  "desc": "Megapixels, aspect ratio and pixel density"
+ },
+ {
+  "slug": "scientific-calculator",
+  "cat": "utilities",
+  "name": "Scientific Calculator",
+  "desc": "Trigonometry, logs, powers, factorials and history"
+ },
+ {
+  "slug": "simple-interest",
+  "cat": "utilities",
+  "name": "Simple Interest",
+  "desc": "Interest on a principal without compounding"
+ },
+ {
+  "slug": "sip-calculator",
+  "cat": "utilities",
+  "name": "SIP Calculator",
+  "desc": "Future value of a monthly investment plan"
+ },
+ {
+  "slug": "inflation-calculator",
+  "cat": "utilities",
+  "name": "Inflation Calculator",
+  "desc": "Future cost and purchasing power over time"
+ },
+ {
+  "slug": "savings-goal",
+  "cat": "utilities",
+  "name": "Savings Goal Calculator",
+  "desc": "How long until you reach a savings target"
+ },
+ {
+  "slug": "rule-of-72",
+  "cat": "utilities",
+  "name": "Rule of 72",
+  "desc": "Years for an investment to double"
+ },
+ {
+  "slug": "unit-price",
+  "cat": "utilities",
+  "name": "Unit Price Comparison",
+  "desc": "Which pack is better value per gram, ml or piece"
+ },
+ {
+  "slug": "vat-calculator",
+  "cat": "utilities",
+  "name": "VAT / GST / Sales Tax",
+  "desc": "Add or remove tax from a price"
+ },
+ {
+  "slug": "average-calculator",
+  "cat": "utilities",
+  "name": "Average Calculator",
+  "desc": "Mean, sum and count of a list of numbers"
+ },
+ {
+  "slug": "weighted-average",
+  "cat": "utilities",
+  "name": "Weighted Average",
+  "desc": "Average where each value has a weight"
+ },
+ {
+  "slug": "prime-checker",
+  "cat": "utilities",
+  "name": "Prime Number Checker",
+  "desc": "Is it prime? Prime factorization and the next prime"
+ },
+ {
+  "slug": "gcd-lcm",
+  "cat": "utilities",
+  "name": "GCD & LCM Calculator",
+  "desc": "Greatest common divisor and least common multiple"
+ },
+ {
+  "slug": "factorial-calculator",
+  "cat": "utilities",
+  "name": "Factorial Calculator",
+  "desc": "Exact n! for large numbers"
+ },
+ {
+  "slug": "exponent-calculator",
+  "cat": "utilities",
+  "name": "Exponent & Root Calculator",
+  "desc": "Powers and nth roots"
+ },
+ {
+  "slug": "logarithm-calculator",
+  "cat": "utilities",
+  "name": "Logarithm Calculator",
+  "desc": "log in any base, ln and log\u2082"
+ },
+ {
+  "slug": "modulo-calculator",
+  "cat": "utilities",
+  "name": "Modulo Calculator",
+  "desc": "Modulo vs. remainder, and the integer quotient"
+ },
+ {
+  "slug": "quadratic-solver",
+  "cat": "utilities",
+  "name": "Quadratic Equation Solver",
+  "desc": "Real and complex roots of ax\u00b2 + bx + c"
+ },
+ {
+  "slug": "fraction-calculator",
+  "cat": "utilities",
+  "name": "Fraction Calculator",
+  "desc": "Add, subtract, multiply and divide fractions"
+ },
+ {
+  "slug": "split-bill",
+  "cat": "utilities",
+  "name": "Split Bill Calculator",
+  "desc": "Split a bill and tip between people"
+ },
+ {
+  "slug": "proportion-calculator",
+  "cat": "utilities",
+  "name": "Proportion Calculator",
+  "desc": "Solve a : b = c : x and simplify ratios"
+ },
+ {
+  "slug": "mortgage-calculator",
+  "cat": "utilities",
+  "name": "Mortgage Calculator",
+  "desc": "Monthly payment, total interest and amortization"
+ },
+ {
+  "slug": "world-clock",
+  "cat": "utilities",
+  "name": "World Clock",
+  "desc": "Current time across cities and time zones"
+ },
+ {
+  "slug": "wifi-qr",
+  "cat": "utilities",
+  "name": "Wi-Fi QR Code",
+  "desc": "Let guests join your Wi-Fi by scanning"
+ },
+ {
+  "slug": "vcard-qr",
+  "cat": "utilities",
+  "name": "Contact QR Code (vCard)",
+  "desc": "A scannable business card"
+ },
+ {
+  "slug": "qr-scanner",
+  "cat": "utilities",
+  "name": "QR Code Scanner",
+  "desc": "Read QR codes from images, screenshots or your camera"
+ },
+ {
+  "slug": "barcode-generator",
+  "cat": "utilities",
+  "name": "Barcode Generator",
+  "desc": "Code 128, EAN-13, UPC-A, EAN-8 and Code 39"
+ },
+ {
+  "slug": "ean-barcode",
+  "cat": "utilities",
+  "name": "EAN-13 Barcode",
+  "desc": "Retail product barcodes with automatic check digit"
+ },
+ {
+  "slug": "upc-barcode",
+  "cat": "utilities",
+  "name": "UPC-A Barcode",
+  "desc": "US/Canada retail barcodes"
+ },
+ {
+  "slug": "week-number",
+  "cat": "utilities",
+  "name": "Week Number",
+  "desc": "ISO week number, day of year and week date ranges"
+ },
+ {
+  "slug": "iso-8601-formatter",
+  "cat": "utilities",
+  "name": "ISO 8601 Formatter",
+  "desc": "A date in ISO 8601, RFC 2822, Unix and more"
+ },
+ {
+  "slug": "relative-time",
+  "cat": "utilities",
+  "name": "Relative Time",
+  "desc": "\u201c3 days ago\u201d or \u201cin 2 hours\u201d for any date"
+ },
+ {
+  "slug": "countdown-timer",
+  "cat": "utilities",
+  "name": "Countdown",
+  "desc": "Live countdown to (or time since) any date"
+ },
+ {
+  "slug": "duration-calculator",
+  "cat": "utilities",
+  "name": "Duration Calculator",
+  "desc": "Add durations like 1h 30m + 2:20:00, convert to ISO 8601"
+ },
+ {
+  "slug": "working-days",
+  "cat": "utilities",
+  "name": "Working Days Calculator",
+  "desc": "Business days between dates, skipping weekends and holidays"
+ },
+ {
+  "slug": "add-days",
+  "cat": "utilities",
+  "name": "Add / Subtract Days",
+  "desc": "The date N days before or after another"
+ },
+ {
+  "slug": "random-number",
+  "cat": "utilities",
+  "name": "Random Number Generator",
+  "desc": "Secure random numbers in any range, unique or sorted"
+ },
+ {
+  "slug": "random-color",
+  "cat": "utilities",
+  "name": "Random Color Generator",
+  "desc": "Random colors with HEX, RGB and HSL"
+ },
+ {
+  "slug": "random-name",
+  "cat": "utilities",
+  "name": "Random Name Generator",
+  "desc": "Made-up names and usernames for testing"
+ },
+ {
+  "slug": "random-picker",
+  "cat": "utilities",
+  "name": "Random Picker",
+  "desc": "Pick winners or shuffle a list fairly"
+ },
+ {
+  "slug": "dice-roller",
+  "cat": "utilities",
+  "name": "Dice Roller & Coin Flip",
+  "desc": "Roll any dice (d4\u2013d100) or flip a coin"
+ },
+ {
+  "slug": "roman-numerals",
+  "cat": "utilities",
+  "name": "Roman Numeral Converter",
+  "desc": "Numbers to Roman numerals and back (1\u20133999)"
+ },
+ {
+  "slug": "number-to-words",
+  "cat": "utilities",
+  "name": "Number to Words",
+  "desc": "Write any number out in English words"
+ },
+ {
+  "slug": "amount-in-words",
+  "cat": "utilities",
+  "name": "Amount in Words (Cheque Writer)",
+  "desc": "Money amounts written out for cheques and invoices"
+ },
+ {
+  "slug": "stopwatch",
+  "cat": "utilities",
+  "name": "Stopwatch",
+  "desc": "Precise stopwatch with lap times"
+ },
+ {
+  "slug": "timer",
+  "cat": "utilities",
+  "name": "Countdown Timer",
+  "desc": "Minutes-and-seconds timer with an alarm"
+ },
+ {
+  "slug": "pomodoro-timer",
+  "cat": "utilities",
+  "name": "Pomodoro Timer",
+  "desc": "Focus and break rounds (25/5/15) with sound"
+ },
+ {
+  "slug": "bmi-calculator",
+  "cat": "utilities",
+  "name": "BMI Calculator",
+  "desc": "Body mass index and the healthy weight range for your height"
+ },
+ {
+  "slug": "calorie-calculator",
+  "cat": "utilities",
+  "name": "Calorie Calculator (TDEE)",
+  "desc": "Daily calories to maintain, lose or gain weight"
+ },
+ {
+  "slug": "age-calculator",
+  "cat": "utilities",
+  "name": "Age Calculator",
+  "desc": "Exact age in years, months and days, and the next birthday"
+ },
+ {
+  "slug": "fuel-cost-calculator",
+  "cat": "utilities",
+  "name": "Fuel Cost Calculator",
+  "desc": "Trip fuel cost from distance, economy and price"
+ },
+ {
+  "slug": "electricity-cost-calculator",
+  "cat": "utilities",
+  "name": "Electricity Cost Calculator",
+  "desc": "Running cost of a device per day, month and year"
+ },
+ {
+  "slug": "pace-calculator",
+  "cat": "utilities",
+  "name": "Running Pace Calculator",
+  "desc": "Pace, speed and race-time predictions"
+ },
+ {
+  "slug": "tone-generator",
+  "cat": "utilities",
+  "name": "Tone Generator",
+  "desc": "Sine, square, saw and triangle tones at any frequency"
+ },
+ {
+  "slug": "noise-generator",
+  "cat": "utilities",
+  "name": "White / Pink / Brown Noise",
+  "desc": "Noise for focus, sleep or acoustic testing"
+ },
+ {
+  "slug": "metronome",
+  "cat": "utilities",
+  "name": "Metronome",
+  "desc": "Accurate clicks with accents, 30\u2013260 BPM"
+ },
+ {
+  "slug": "salary-calculator",
+  "cat": "utilities",
+  "name": "Hourly \u2194 Annual Salary",
+  "desc": "Convert between hourly, weekly, monthly and yearly pay"
+ },
+ {
+  "slug": "roi-calculator",
+  "cat": "utilities",
+  "name": "ROI Calculator",
+  "desc": "Return on investment, with annualized return"
+ },
+ {
+  "slug": "freelance-rate-calculator",
+  "cat": "utilities",
+  "name": "Freelance Rate Calculator",
+  "desc": "Hourly and day rate from your income goal, costs and tax"
+ },
+ {
+  "slug": "invoice-generator",
+  "cat": "business",
+  "name": "Invoice Generator",
+  "desc": "Professional invoices with line items, tax and discounts, saved as PDF"
+ },
+ {
+  "slug": "receipt-generator",
+  "cat": "business",
+  "name": "Receipt Generator",
+  "desc": "Create a printable receipt and save it as PDF"
+ },
+ {
+  "slug": "quote-generator",
+  "cat": "business",
+  "name": "Quote / Estimate Generator",
+  "desc": "Price quotes with validity dates"
+ },
+ {
+  "slug": "bill-generator",
+  "cat": "business",
+  "name": "Simple Bill Generator",
+  "desc": "A quick bill for a customer"
+ },
+ {
+  "slug": "expense-report",
+  "cat": "business",
+  "name": "Expense Report",
+  "desc": "Itemized expenses for reimbursement"
+ },
+ {
+  "slug": "packing-slip",
+  "cat": "business",
+  "name": "Packing Slip",
+  "desc": "Shipment contents without prices"
+ },
+ {
+  "slug": "profit-margin",
+  "cat": "business",
+  "name": "Profit Margin Calculator",
+  "desc": "Margin, markup and profit from cost and price"
+ },
+ {
+  "slug": "markup-calculator",
+  "cat": "business",
+  "name": "Markup Calculator",
+  "desc": "Selling price from cost and markup"
+ },
+ {
+  "slug": "break-even-calculator",
+  "cat": "business",
+  "name": "Break-even Calculator",
+  "desc": "Units and revenue needed to cover costs"
+ },
+ {
+  "slug": "revenue-calculator",
+  "cat": "business",
+  "name": "Revenue Calculator",
+  "desc": "Revenue now and projected with monthly growth"
+ },
+ {
+  "slug": "commission-calculator",
+  "cat": "business",
+  "name": "Commission Calculator",
+  "desc": "Sales commission and total earnings"
+ },
+ {
+  "slug": "roas-calculator",
+  "cat": "business",
+  "name": "ROAS Calculator",
+  "desc": "Return on ad spend"
+ },
+ {
+  "slug": "conversion-rate",
+  "cat": "business",
+  "name": "Conversion Rate Calculator",
+  "desc": "Conversions as a share of visitors"
+ },
+ {
+  "slug": "ctr-calculator",
+  "cat": "business",
+  "name": "CTR Calculator",
+  "desc": "Click-through rate from impressions and clicks"
+ },
+ {
+  "slug": "cpm-calculator",
+  "cat": "business",
+  "name": "CPM Calculator",
+  "desc": "Cost per thousand impressions"
+ },
+ {
+  "slug": "cpc-calculator",
+  "cat": "business",
+  "name": "CPC Calculator",
+  "desc": "Cost per click"
+ },
+ {
+  "slug": "invoice-hours",
+  "cat": "business",
+  "name": "Timesheet to Invoice",
+  "desc": "Turn hours \u00d7 rate into an invoice"
+ },
+ {
+  "slug": "purchase-order",
+  "cat": "business",
+  "name": "Purchase Order Generator",
+  "desc": "Purchase orders to send to suppliers"
+ },
+ {
+  "slug": "proforma-invoice",
+  "cat": "business",
+  "name": "Proforma Invoice",
+  "desc": "A preliminary invoice for quotes and customs"
+ },
+ {
+  "slug": "credit-note",
+  "cat": "business",
+  "name": "Credit Note",
+  "desc": "Credit notes for refunds and invoice corrections"
+ },
+ {
+  "slug": "social-image-maker",
+  "cat": "social",
+  "name": "Social Image Maker",
+  "desc": "Post images for every platform, photo, background, headline"
+ },
+ {
+  "slug": "social-character-counter",
+  "cat": "social",
+  "name": "Social Character Counter",
+  "desc": "Live limits for X, Instagram, LinkedIn, TikTok, YouTube, SEO and SMS"
+ },
+ {
+  "slug": "caption-formatter",
+  "cat": "social",
+  "name": "Caption Formatter",
+  "desc": "Instagram-safe line breaks and tidy hashtags"
+ },
+ {
+  "slug": "social-image-resizer",
+  "cat": "social",
+  "name": "Social Image Resizer",
+  "desc": "Fit a photo to any platform size with safe areas"
+ },
+ {
+  "slug": "instagram-post-image",
+  "cat": "social",
+  "name": "Instagram Post (1080\u00d71080)",
+  "desc": "Square posts"
+ },
+ {
+  "slug": "instagram-story-image",
+  "cat": "social",
+  "name": "Instagram Story (1080\u00d71920)",
+  "desc": "Stories and Reels covers with safe areas"
+ },
+ {
+  "slug": "x-post-image",
+  "cat": "social",
+  "name": "X / Twitter Post Image (1600\u00d7900)",
+  "desc": "In-feed images that don\u2019t get cropped"
+ },
+ {
+  "slug": "x-header-image",
+  "cat": "social",
+  "name": "X / Twitter Header (1500\u00d7500)",
+  "desc": "Profile header with avatar overlap guide"
+ },
+ {
+  "slug": "linkedin-post-image",
+  "cat": "social",
+  "name": "LinkedIn Post (1200\u00d7627)",
+  "desc": "Feed images and article covers"
+ },
+ {
+  "slug": "linkedin-banner-image",
+  "cat": "social",
+  "name": "LinkedIn Banner (1584\u00d7396)",
+  "desc": "Profile background banner"
+ },
+ {
+  "slug": "youtube-thumbnail-image",
+  "cat": "social",
+  "name": "YouTube Thumbnail (1280\u00d7720)",
+  "desc": "Bold thumbnails with big readable text"
+ },
+ {
+  "slug": "youtube-banner-image",
+  "cat": "social",
+  "name": "YouTube Banner (2560\u00d71440)",
+  "desc": "Channel art with the TV/desktop/mobile safe area"
+ },
+ {
+  "slug": "profile-picture-maker",
+  "cat": "social",
+  "name": "Profile Picture Maker",
+  "desc": "Square or round avatars from any photo"
+ },
+ {
+  "slug": "line-break-formatter",
+  "cat": "social",
+  "name": "Line Break Formatter",
+  "desc": "Keep blank lines in Instagram and LinkedIn posts"
+ },
+ {
+  "slug": "hashtag-formatter",
+  "cat": "social",
+  "name": "Hashtag Formatter",
+  "desc": "Turn words into clean, unique #CamelCase hashtags"
+ },
+ {
+  "slug": "thread-splitter",
+  "cat": "social",
+  "name": "Thread Splitter",
+  "desc": "Split long text into numbered posts for X, Threads, Bluesky or Mastodon"
+ },
+ {
+  "slug": "password-generator",
+  "cat": "security",
+  "name": "Password Generator",
+  "desc": "Strong random passwords with entropy estimate"
+ },
+ {
+  "slug": "passphrase-generator",
+  "cat": "security",
+  "name": "Passphrase Generator",
+  "desc": "Memorable multi-word passphrases"
+ },
+ {
+  "slug": "exif-viewer",
+  "cat": "security",
+  "name": "EXIF Viewer",
+  "desc": "See exactly what your photos reveal"
+ },
+ {
+  "slug": "exif-remover",
+  "cat": "security",
+  "name": "EXIF Remover",
+  "desc": "Remove location and camera data from photos"
+ },
+ {
+  "slug": "jwt-inspect",
+  "cat": "security",
+  "name": "Token Inspector",
+  "desc": "Check a JWT\u2019s claims and expiry before using it"
+ },
+ {
+  "slug": "random-hex",
+  "cat": "security",
+  "name": "Random Hex Generator",
+  "desc": "Secure random hexadecimal strings"
+ },
+ {
+  "slug": "random-base64",
+  "cat": "security",
+  "name": "Random Base64 / Key Generator",
+  "desc": "Secure random bytes as hex, Base64 and Base64URL"
+ },
+ {
+  "slug": "pin-generator",
+  "cat": "security",
+  "name": "PIN Generator",
+  "desc": "Random numeric PINs"
+ },
+ {
+  "slug": "audio-inspector",
+  "cat": "media",
+  "name": "Audio Inspector",
+  "desc": "Format, duration, sample rate, tags and waveform"
+ },
+ {
+  "slug": "audio-trimmer",
+  "cat": "media",
+  "name": "Audio Trimmer",
+  "desc": "Cut a section of audio and save it as WAV"
+ },
+ {
+  "slug": "video-frames",
+  "cat": "media",
+  "name": "Video Frame Extractor",
+  "desc": "Save frames at any time or interval as images"
+ },
+ {
+  "slug": "video-trim",
+  "cat": "media",
+  "name": "Trim Video",
+  "desc": "Cut a clip out of a video and save it (re-encoded in real time)"
+ },
+ {
+  "slug": "audio-waveform",
+  "cat": "media",
+  "name": "Waveform Viewer",
+  "desc": "Render a waveform image for any audio file"
+ },
+ {
+  "slug": "video-inspector",
+  "cat": "media",
+  "name": "Video Metadata",
+  "desc": "Duration, resolution and frame preview"
+ },
+ {
+  "slug": "video-thumbnails",
+  "cat": "media",
+  "name": "Video Thumbnails",
+  "desc": "A grid of evenly spaced thumbnails from a video"
+ },
+ {
+  "slug": "video-to-gif",
+  "cat": "media",
+  "name": "Video to GIF",
+  "desc": "Turn a short clip into an animated GIF"
+ },
+ {
+  "slug": "audio-spectrogram",
+  "cat": "media",
+  "name": "Audio Spectrogram",
+  "desc": "See frequencies over time; find the dominant pitch"
+ },
+ {
+  "slug": "extract-audio",
+  "cat": "media",
+  "name": "Extract Audio from Video",
+  "desc": "Save a video\u2019s soundtrack as WAV (trim and fade optional)"
+ },
+ {
+  "slug": "audio-volume",
+  "cat": "media",
+  "name": "Change Audio Volume",
+  "desc": "Make audio louder or quieter, with fades"
+ },
+ {
+  "slug": "audio-fade",
+  "cat": "media",
+  "name": "Audio Fade In / Out",
+  "desc": "Add smooth fades to a clip"
+ },
+ {
+  "slug": "video-crop",
+  "cat": "media",
+  "name": "Crop Video",
+  "desc": "Crop to 1:1, 9:16, 4:5 or 16:9"
+ },
+ {
+  "slug": "video-compress",
+  "cat": "media",
+  "name": "Compress Video",
+  "desc": "Smaller video by lowering resolution and bitrate"
+ },
+ {
+  "slug": "video-resize",
+  "cat": "media",
+  "name": "Resize Video",
+  "desc": "Scale a video down to any size"
+ },
+ {
+  "slug": "mute-video",
+  "cat": "media",
+  "name": "Remove Audio from Video",
+  "desc": "A silent copy of your video"
+ },
+ {
+  "slug": "gif-maker-media",
+  "cat": "media",
+  "name": "Images to GIF",
+  "desc": "Turn a set of images into an animated GIF"
+ },
+ {
+  "slug": "screen-recorder",
+  "cat": "media",
+  "name": "Screen Recorder",
+  "desc": "Record your screen, a window or a tab, with mic and system audio"
+ },
+ {
+  "slug": "webcam-recorder",
+  "cat": "media",
+  "name": "Webcam Recorder",
+  "desc": "Record video from your camera and microphone"
+ },
+ {
+  "slug": "voice-recorder",
+  "cat": "media",
+  "name": "Voice Recorder",
+  "desc": "Record audio from your microphone, save as WebM/M4A or WAV"
+ },
+ {
+  "slug": "audio-speed",
+  "cat": "media",
+  "name": "Change Audio Speed",
+  "desc": "Speed up or slow down audio (pitch follows, like a tape)"
+ },
+ {
+  "slug": "audio-tempo",
+  "cat": "media",
+  "name": "Change Tempo (Keep Pitch)",
+  "desc": "Faster or slower audio without the chipmunk effect"
+ },
+ {
+  "slug": "audio-pitch",
+  "cat": "media",
+  "name": "Pitch Shifter",
+  "desc": "Shift pitch up or down in semitones, keeping the length"
+ },
+ {
+  "slug": "reverse-audio",
+  "cat": "media",
+  "name": "Reverse Audio",
+  "desc": "Play a recording backwards"
+ },
+ {
+  "slug": "normalize-audio",
+  "cat": "media",
+  "name": "Normalize Audio",
+  "desc": "Raise the level so the loudest peak hits a target"
+ },
+ {
+  "slug": "remove-silence",
+  "cat": "media",
+  "name": "Remove Silence",
+  "desc": "Cut long pauses and trim silent starts and ends"
+ },
+ {
+  "slug": "stereo-to-mono",
+  "cat": "media",
+  "name": "Stereo \u2194 Mono",
+  "desc": "Mix to mono, duplicate to stereo, swap or extract channels"
+ },
+ {
+  "slug": "audio-converter",
+  "cat": "media",
+  "name": "Audio to WAV Converter",
+  "desc": "Convert MP3, M4A, Ogg, FLAC or video audio to WAV (16/24/32-bit, any sample rate)"
+ },
+ {
+  "slug": "audio-joiner",
+  "cat": "media",
+  "name": "Audio Joiner",
+  "desc": "Merge several audio files into one, with gaps or crossfades"
+ },
+ {
+  "slug": "frequency-sweep",
+  "cat": "media",
+  "name": "Frequency Sweep",
+  "desc": "A tone gliding from low to high, test speakers and hearing"
+ },
+ {
+  "slug": "binaural-beats",
+  "cat": "media",
+  "name": "Binaural Beats",
+  "desc": "Slightly different tones in each ear (headphones)"
+ },
+ {
+  "slug": "dtmf-generator",
+  "cat": "media",
+  "name": "DTMF Tone Generator",
+  "desc": "Telephone keypad tones for any number"
+ },
+ {
+  "slug": "video-rotate",
+  "cat": "media",
+  "name": "Rotate / Flip Video",
+  "desc": "Turn a sideways video upright or mirror it"
+ },
+ {
+  "slug": "video-speed",
+  "cat": "media",
+  "name": "Change Video Speed",
+  "desc": "Speed up or slow down a video (audio pitch is kept)"
+ },
+ {
+  "slug": "video-converter",
+  "cat": "media",
+  "name": "Video Converter (WebM / MP4)",
+  "desc": "Re-encode a video to WebM or MP4, whatever this browser can encode"
+ },
+ {
+  "slug": "excel-viewer",
+  "cat": "excel",
+  "name": "Excel Viewer",
+  "desc": "Open XLSX, XLS, ODS or CSV and browse every sheet"
+ },
+ {
+  "slug": "excel-editor",
+  "cat": "excel",
+  "name": "Excel Editor",
+  "desc": "Edit cells, add rows and columns, save back to XLSX"
+ },
+ {
+  "slug": "excel-to-csv",
+  "cat": "excel",
+  "name": "Excel to CSV",
+  "desc": "Export one or all sheets as CSV files"
+ },
+ {
+  "slug": "csv-to-excel",
+  "cat": "excel",
+  "name": "CSV to Excel",
+  "desc": "Turn one or more CSV files into an XLSX workbook"
+ },
+ {
+  "slug": "excel-to-json",
+  "cat": "excel",
+  "name": "Excel to JSON",
+  "desc": "Convert sheets to JSON arrays or objects"
+ },
+ {
+  "slug": "json-to-excel",
+  "cat": "excel",
+  "name": "JSON to Excel",
+  "desc": "Turn a JSON array into a spreadsheet"
+ },
+ {
+  "slug": "excel-to-pdf",
+  "cat": "excel",
+  "name": "Excel to PDF",
+  "desc": "Print a sheet to a clean PDF table"
+ },
+ {
+  "slug": "excel-to-html",
+  "cat": "excel",
+  "name": "Excel to HTML Table",
+  "desc": "Get an HTML table from any sheet"
+ },
+ {
+  "slug": "excel-to-markdown",
+  "cat": "excel",
+  "name": "Excel to Markdown",
+  "desc": "Copy a sheet as a Markdown table"
+ },
+ {
+  "slug": "excel-merge-files",
+  "cat": "excel",
+  "name": "Merge Excel Files",
+  "desc": "Combine many workbooks into one"
+ },
+ {
+  "slug": "excel-merge-sheets",
+  "cat": "excel",
+  "name": "Merge Sheets",
+  "desc": "Stack all sheets into one, with a source column"
+ },
+ {
+  "slug": "excel-split-sheets",
+  "cat": "excel",
+  "name": "Split Workbook by Sheet",
+  "desc": "Save each sheet as its own file"
+ },
+ {
+  "slug": "excel-split-rows",
+  "cat": "excel",
+  "name": "Split Sheet by Rows or Value",
+  "desc": "Split a big sheet every N rows or by a column value"
+ },
+ {
+  "slug": "excel-remove-duplicates",
+  "cat": "excel",
+  "name": "Remove Duplicate Rows",
+  "desc": "Dedupe by all or chosen columns"
+ },
+ {
+  "slug": "excel-compare",
+  "cat": "excel",
+  "name": "Compare Two Sheets",
+  "desc": "Find added, removed and changed rows by key"
+ },
+ {
+  "slug": "excel-vlookup",
+  "cat": "excel",
+  "name": "VLOOKUP / Join Sheets",
+  "desc": "Match two sheets on a key column and pull columns across"
+ },
+ {
+  "slug": "excel-pivot",
+  "cat": "excel",
+  "name": "Pivot Table",
+  "desc": "Group by rows and columns with sum, count, average, min, max"
+ },
+ {
+  "slug": "excel-group-totals",
+  "cat": "excel",
+  "name": "Group Subtotals",
+  "desc": "Subtotal a value column for each group"
+ },
+ {
+  "slug": "excel-sort-filter",
+  "cat": "excel",
+  "name": "Sort & Filter",
+  "desc": "Sort by columns and filter rows, then export"
+ },
+ {
+  "slug": "excel-clean",
+  "cat": "excel",
+  "name": "Clean Spreadsheet",
+  "desc": "Trim spaces, fix case, drop empty rows and columns"
+ },
+ {
+  "slug": "excel-find-replace",
+  "cat": "excel",
+  "name": "Find & Replace in Excel",
+  "desc": "Replace text across all cells and sheets"
+ },
+ {
+  "slug": "excel-text-to-columns",
+  "cat": "excel",
+  "name": "Text to Columns",
+  "desc": "Split one column into many by a delimiter"
+ },
+ {
+  "slug": "excel-combine-columns",
+  "cat": "excel",
+  "name": "Combine Columns",
+  "desc": "Join columns into one with a separator"
+ },
+ {
+  "slug": "excel-transpose",
+  "cat": "excel",
+  "name": "Transpose Sheet",
+  "desc": "Swap rows and columns"
+ },
+ {
+  "slug": "excel-unpivot",
+  "cat": "excel",
+  "name": "Unpivot (Wide to Long)",
+  "desc": "Turn column headers into row values"
+ },
+ {
+  "slug": "excel-column-stats",
+  "cat": "excel",
+  "name": "Column Statistics",
+  "desc": "Count, sum, average, min, max and blanks per column"
+ },
+ {
+  "slug": "excel-chart",
+  "cat": "excel",
+  "name": "Excel Chart",
+  "desc": "Make a bar, line or pie chart from sheet columns"
+ },
+ {
+  "slug": "excel-sheet-info",
+  "cat": "excel",
+  "name": "Workbook Inspector",
+  "desc": "Sheets, sizes, formulas, merged cells and named ranges"
+ },
+ {
+  "slug": "excel-formula-extractor",
+  "cat": "excel",
+  "name": "Formula Extractor",
+  "desc": "List every formula in a workbook with its cell"
+ },
+ {
+  "slug": "excel-date-converter",
+  "cat": "excel",
+  "name": "Excel Date Converter",
+  "desc": "Convert Excel serial numbers to dates and back"
+ },
+ {
+  "slug": "excel-column-letters",
+  "cat": "excel",
+  "name": "Column Letter Converter",
+  "desc": "Turn A, Z, AA, XFD into numbers and back"
+ },
+ {
+  "slug": "excel-formula-reference",
+  "cat": "excel",
+  "name": "Excel Formula Reference",
+  "desc": "Searchable list of common Excel functions with examples"
+ },
+ {
+  "slug": "excel-formula-builder",
+  "cat": "excel",
+  "name": "Formula Builder",
+  "desc": "Build VLOOKUP, XLOOKUP, IF, SUMIFS and INDEX/MATCH formulas"
+ },
+ {
+  "slug": "excel-random-sample",
+  "cat": "excel",
+  "name": "Random Sample Rows",
+  "desc": "Pick N random rows from a sheet"
+ },
+ {
+  "slug": "excel-fill-down",
+  "cat": "excel",
+  "name": "Fill Down Blanks",
+  "desc": "Fill empty cells with the value above"
+ },
+ {
+  "slug": "excel-number-cleaner",
+  "cat": "excel",
+  "name": "Fix Numbers Stored as Text",
+  "desc": "Turn text like \"1,23,456\" or \"$1,200\" into real numbers"
+ }
+]
