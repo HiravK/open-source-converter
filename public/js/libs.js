@@ -116,3 +116,16 @@ export async function decodeAudio(file) {
   const ctx = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(2, 44100, 44100);
   return await ctx.decodeAudioData(await file.arrayBuffer());
 }
+
+/** Embed Noto Sans (regular + bold) into a pdf-lib document; it covers ₹, €, accents and most scripts.
+ *  Returns { font, bold, unicode } and falls back to Helvetica if the font can't load. */
+export async function pdfFonts(doc) {
+  const { StandardFonts } = await lib.pdfLib();
+  try {
+    doc.registerFontkit(await lib.pdfFontkit());
+    const [r, b] = await Promise.all(['/fonts/NotoSans-Regular.ttf', '/fonts/NotoSans-Bold.ttf'].map(u => fetch(u).then(x => { if (!x.ok) throw new Error('font'); return x.arrayBuffer(); })));
+    return { font: await doc.embedFont(r, { subset: true }), bold: await doc.embedFont(b, { subset: true }), unicode: true };
+  } catch {
+    return { font: await doc.embedFont(StandardFonts.Helvetica), bold: await doc.embedFont(StandardFonts.HelveticaBold), unicode: false };
+  }
+}
