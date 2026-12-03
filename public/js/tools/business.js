@@ -7,6 +7,7 @@ const r2 = (x) => Math.round(x * 100) / 100;
 
 /* ---------------- document builder ---------------- */
 // [code, symbol shown on screen, symbol written in the PDF (Helvetica cannot encode every glyph)]
+let pdfUnicode = false;
 const CURRENCIES = [['INR', '₹', 'Rs.'], ['USD', '$', '$'], ['EUR', '€', 'EUR '], ['GBP', '£', '£'], ['AUD', 'A$', 'A$'], ['CAD', 'C$', 'C$'], ['SGD', 'S$', 'S$'], ['AED', 'AED ', 'AED '], ['JPY', '¥', 'JPY '], ['CHF', 'CHF ', 'CHF ']];
 const COL_LABEL = { date: 'Date', desc: 'Description', cat: 'Category', sku: 'SKU', qty: 'Qty', rate: 'Rate', tax: 'Tax %', disc: 'Disc %' };
 const today = () => new Date().toISOString().slice(0, 10);
@@ -107,7 +108,7 @@ function documentTool(root, slug) {
   F.notes.addEventListener('input', () => refresh()); F.terms.addEventListener('input', () => refresh());
 
   /* calculations */
-  const money = (n, pdf) => { const c = CURRENCIES.find(x => x[0] === F.cur.value) || CURRENCIES[0]; const loc = c[0] === 'INR' ? 'en-IN' : 'en-US'; return (n < 0 ? '-' : '') + (pdf ? c[2] : c[1]) + Math.abs(n).toLocaleString(loc, { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+  const money = (n, pdf) => { const c = CURRENCIES.find(x => x[0] === F.cur.value) || CURRENCIES[0]; const loc = c[0] === 'INR' ? 'en-IN' : 'en-US'; return (n < 0 ? '-' : '') + (pdf && !pdfUnicode ? c[2] : c[1]) + Math.abs(n).toLocaleString(loc, { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
   const compute = () => {
     let sub = 0, tax = 0;
     const lines = items.map(it => {
@@ -151,9 +152,15 @@ function documentTool(root, slug) {
   const makePdf = async () => {
     const { PDFDocument, StandardFonts, rgb } = await lib.pdfLib();
     const doc = await PDFDocument.create();
-    const font = await doc.embedFont(StandardFonts.Helvetica), bold = await doc.embedFont(StandardFonts.HelveticaBold);
+    let font, bold, unicode = false;
+    try { // Noto Sans has ₹ € and most scripts; fall back to Helvetica if it can't load.
+      doc.registerFontkit(await lib.pdfFontkit());
+      const [r, b] = await Promise.all(['/fonts/NotoSans-Regular.ttf', '/fonts/NotoSans-Bold.ttf'].map(u => fetch(u).then(x => { if (!x.ok) throw new Error('font'); return x.arrayBuffer(); })));
+      font = await doc.embedFont(r, { subset: true }); bold = await doc.embedFont(b, { subset: true }); unicode = true;
+    } catch { font = await doc.embedFont(StandardFonts.Helvetica); bold = await doc.embedFont(StandardFonts.HelveticaBold); }
+    pdfUnicode = unicode;
     const ok = new Set(font.getCharacterSet());
-    const clean = (s) => [...String(s ?? '').replace(/₹/g, 'Rs.').replace(/\t/g, ' ').replace(/[–—]/g, '-').replace(/ /g, ' ')].map(ch => ok.has(ch.codePointAt(0)) ? ch : '?').join('');
+    const clean = (s) => [...String(s ?? '').replace(/₹/g, unicode ? '₹' : 'Rs.').replace(/\t/g, ' ').replace(/\u00a0/g, ' ').replace(/[–—]/g, m => unicode ? m : '-')].map(ch => ch === '\n' || ok.has(ch.codePointAt(0)) ? ch : '?').join('');
     const wrap = (text, f, size, maxW) => {
       const lines = [];
       for (const para of clean(text).split(/\r?\n/)) {
@@ -256,7 +263,7 @@ function documentTool(root, slug) {
       D.prices ? row(field('Shipping / other charges', F.ship), D.paid ? field('Amount already paid', F.paid) : '') : ''),
     panel(cols(field('Notes', F.notes), field('Terms', F.terms))),
     err, actions(pdfBtn, printBtn), paper,
-    note(D.prices && F.cur.value === 'INR' ? 'The PDF uses the standard Helvetica font, which has no rupee glyph, so amounts print as "Rs." in the PDF. The on-screen preview shows ₹.' : 'Everything is generated in your browser; nothing is uploaded.'));
+    note('Everything is generated in your browser; nothing is uploaded.'));
   drawItems(); refresh();
 }
 
